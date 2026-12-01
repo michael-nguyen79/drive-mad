@@ -1,0 +1,5 @@
+dist/
+.release/
+.platform/
+test-results/
+.DS_Store
