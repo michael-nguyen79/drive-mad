@@ -1,0 +1,2315 @@
+{
+  "entrypoint": "https://drive-mad.funnygames.dpdns.org/releases/94c0759f79ba2d7396e215483ed6db1d7de7bff8-46812284379-1/index.html",
+  "viewport": [
+    1280,
+    720
+  ],
+  "browser": "153.0.8010.12",
+  "qaOnly": true,
+  "qaUnlock": "Real menu presentation override in a disposable context; native level selection remains through menu clicks. Does not write production or user saves.",
+  "levels": [
+    {
+      "index": 0,
+      "number": 1,
+      "name": "First Gear",
+      "file": "baseline/001.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 155,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 01; special families additionally inspected by source research agent",
+      "sourcePngSha256": "25d693c6ce8a3f37b773908fa6b8e1d22705ee259a6ef7e90d0da32e86197ae4",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 1,
+      "number": 2,
+      "name": "Back Up",
+      "file": "baseline/002.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 291,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 01; special families additionally inspected by source research agent",
+      "sourcePngSha256": "7b5d47a1af8be36e523ac4eed2d3fe474566e307628372443bfc8fafc28d2ac4",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 2,
+      "number": 3,
+      "name": "Rope Bridge",
+      "file": "baseline/003.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 425,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "exposed-chassis pickup",
+      "observations": "Open rear frame and different engine/cab arrangement",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 01; special families additionally inspected by source research agent",
+      "sourcePngSha256": "569d4df3833f16de1cf03c96557f39004925d26a95f7cbe25292b355d17ce001",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 3,
+      "number": 4,
+      "name": "Ramp Up",
+      "file": "baseline/004.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 559,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 01; special families additionally inspected by source research agent",
+      "sourcePngSha256": "d471d4fac4a6a30f8a6e13a88d75f823b4350dadcc787d2a0c1f7da682096ffc",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 4,
+      "number": 5,
+      "name": "Limo Ledge",
+      "file": "baseline/005.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 693,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "stretched monster limo",
+      "observations": "Long cab/body, preserve wheelbase",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 01; special families additionally inspected by source research agent",
+      "sourcePngSha256": "b35e04bb891ac26c0a32fc2ac99c6dcfc885fec656e651219630d44c84fe88e1",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 5,
+      "number": 6,
+      "name": "Smash Hit",
+      "file": "baseline/006.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 828,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "pickup on small wheels",
+      "observations": "Exposed rear frame and smaller wheels",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 01; special families additionally inspected by source research agent",
+      "sourcePngSha256": "8f096304f7b4f37e2a2f21623116b6e5725e406879722aade48a1c67c05fc278",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 6,
+      "number": 7,
+      "name": "Square Wheels",
+      "file": "baseline/007.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 962,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "square-wheel pickup",
+      "observations": "Square tires are the puzzle; preserve square running gear",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 01; special families additionally inspected by source research agent",
+      "sourcePngSha256": "cca2d435ff98d20f1e667985a499a98c9556879cbfa0790085453d7217361d22",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 7,
+      "number": 8,
+      "name": "Loop the Loop",
+      "file": "baseline/008.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 1097,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 01; special families additionally inspected by source research agent",
+      "sourcePngSha256": "4b03cfc915172209a099aae43eaed3212747cc2bcd555cad67faf07057b87ea6",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 8,
+      "number": 9,
+      "name": "Slippery Slope",
+      "file": "baseline/009.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 1231,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 01; special families additionally inspected by source research agent",
+      "sourcePngSha256": "1fbc378f4a70ddbb3b521333edc5fbac35bd03caea9eafbf598ebb74122960bb",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 9,
+      "number": 10,
+      "name": "Tire Studs",
+      "file": "baseline/010.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 1365,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 01; special families additionally inspected by source research agent",
+      "sourcePngSha256": "3d858628c6e02c9936535315c0070d2a4edea71afdaf9123c574418afeee383e",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 10,
+      "number": 11,
+      "name": "Draw Bridge",
+      "file": "baseline/011.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 1500,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "pickup short bed",
+      "observations": "Exposed rear chassis",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 02; special families additionally inspected by source research agent",
+      "sourcePngSha256": "44d3e810c8468f99fb37dd48e89224be4b8c2497e7ad7cdb0510c3bba2259165",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 11,
+      "number": 12,
+      "name": "Rocket Car",
+      "file": "baseline/012.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 1634,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "rocket-pod pickup",
+      "observations": "Side pods and cab",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 02; special families additionally inspected by source research agent",
+      "sourcePngSha256": "4b517b828a3f5ad9b46d03bf9d45e4c6b432b2bec193889c40a233be6d8dddab",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 12,
+      "number": 13,
+      "name": "Go West",
+      "file": "baseline/013.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 1768,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "reverse-facing pickup",
+      "observations": "Reverse orientation",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 02; special families additionally inspected by source research agent",
+      "sourcePngSha256": "81f3736d15799fc98eb41e805378b8422888002f8a894bddcadff2271f834f04",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 13,
+      "number": 14,
+      "name": "Snow Plow",
+      "file": "baseline/014.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 1902,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "snowplow",
+      "observations": "Front blade, extended chassis, preserve contacts",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 02; special families additionally inspected by source research agent",
+      "sourcePngSha256": "17f962b6f78f029ea34755c572c2860b2ced74d971e6b717ebe63d573eaf0f57",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 14,
+      "number": 15,
+      "name": "Full Swing",
+      "file": "baseline/015.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 2034,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "suspended pendulum",
+      "observations": "Hanging cab and overhead wheel; retain mechanism",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 02; special families additionally inspected by source research agent",
+      "sourcePngSha256": "cd66e44a605ec55a649c3ed04716dcdb4513cbaeda7a6865d4b5ee4496d62b33",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 15,
+      "number": 16,
+      "name": "Double Decker",
+      "file": "baseline/016.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 2168,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "double-decker cab",
+      "observations": "Two stacked cab levels",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 02; special families additionally inspected by source research agent",
+      "sourcePngSha256": "77aee09d9b82f1161bb0504a4aa8c5758c7284000c8f65503dd135ed54667ee8",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 16,
+      "number": 17,
+      "name": "Truck Jump",
+      "file": "baseline/017.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 2300,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 02; special families additionally inspected by source research agent",
+      "sourcePngSha256": "eaa2cbed2bd088ceb4601dc4d2613de5e476ee5c841f4b2ffc19ec80cbd99cfb",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 17,
+      "number": 18,
+      "name": "Tank",
+      "file": "baseline/018.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 2434,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "eight-wheel flat chassis",
+      "observations": "Eight wheels, open gray side guards, no conventional tank tracks",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 02; special families additionally inspected by source research agent",
+      "sourcePngSha256": "d1adb638724b85e3b29ab600b4e3be9109ac3ed5a14ece9532bab7044175fc1d",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 18,
+      "number": 19,
+      "name": "Trailer",
+      "file": "baseline/019.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 2567,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "articulated trailer",
+      "observations": "Cab plus independently attached rear unit",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 02; special families additionally inspected by source research agent",
+      "sourcePngSha256": "fab4ae9ea5bdb6ed8abf4c8e8501582c21878cb9c5149c7e137f7d0fc9d80638",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 19,
+      "number": 20,
+      "name": "Double Trouble",
+      "file": "baseline/020.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 2700,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "paired pickups",
+      "observations": "Two vehicles simultaneously",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 02; special families additionally inspected by source research agent",
+      "sourcePngSha256": "dc1dd206b3cb969c1a8c078f7dcb3da8600bfa0dc4b385dbbe2f2a0f8f6d4e7e",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 20,
+      "number": 21,
+      "name": "Slam Dunk",
+      "file": "baseline/021.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 2832,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 03; special families additionally inspected by source research agent",
+      "sourcePngSha256": "e9c57e3855cd0623c8eaf8bf4532f562e93ecf4301e1f0aa3783975e159738cc",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 21,
+      "number": 22,
+      "name": "Climbing Walls",
+      "file": "baseline/022.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 2966,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "double-pod pickup",
+      "observations": "Symmetric pods",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 03; special families additionally inspected by source research agent",
+      "sourcePngSha256": "5444acf27e22a070a3a57a178296f1bf827c4a18e262caa75d2c82674a0b8e49",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 22,
+      "number": 23,
+      "name": "Mobile Home",
+      "file": "baseline/023.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 3100,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "mobile house",
+      "observations": "House/platform silhouette is the vehicle",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 03; special families additionally inspected by source research agent",
+      "sourcePngSha256": "085af16c856ce648b59e223873a8d108f7f2e8850c64cfb601e717167457c7b1",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 23,
+      "number": 24,
+      "name": "Mini",
+      "file": "baseline/024.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 3233,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "mini monster pickup",
+      "observations": "Very short wheelbase and body",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 03; special families additionally inspected by source research agent",
+      "sourcePngSha256": "c5907107702bb4eb3f1de5d0a81efb42d70c762bd10901e715f8e055e841610c",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 24,
+      "number": 25,
+      "name": "Moon Buggy",
+      "file": "baseline/025.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 3367,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "six-wheel cargo rover",
+      "observations": "Three axles, white cargo tray and orange load",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 03; special families additionally inspected by source research agent",
+      "sourcePngSha256": "90abced09690bd384a94caf510c6074ffc9a02ee39747baee59f6131a8cab8a8",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 25,
+      "number": 26,
+      "name": "Parking Garage",
+      "file": "baseline/026.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 3500,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "small-wheel pickup",
+      "observations": "Small street-sized tires with normal cab",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 03; special families additionally inspected by source research agent",
+      "sourcePngSha256": "eaf0be919cecf17d4a2c31f06eb68d4a3d80f47433f3e3d3ba56a2dca88a8b40",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 26,
+      "number": 27,
+      "name": "Car Crusher",
+      "file": "baseline/027.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 3634,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 03; special families additionally inspected by source research agent",
+      "sourcePngSha256": "6f48f26f52714508e9fad66376ce417fa95e3f6890f9db12613296b3fa8ebd09",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 27,
+      "number": 28,
+      "name": "DD",
+      "file": "baseline/028.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 3766,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "flat side-view pickup",
+      "observations": "Orthographic side view",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 03; special families additionally inspected by source research agent",
+      "sourcePngSha256": "fdf4d2183582c29695e1af0cb506f3747c6cd48816930189dedd1c26f766b2eb",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 28,
+      "number": 29,
+      "name": "Push Box",
+      "file": "baseline/029.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 3897,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 03; special families additionally inspected by source research agent",
+      "sourcePngSha256": "0a32f8ae7901f3d6f831242289435384b5b30b7289995633a50c3900ac215b51",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 29,
+      "number": 30,
+      "name": "Shredder",
+      "file": "baseline/030.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 4032,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 03; special families additionally inspected by source research agent",
+      "sourcePngSha256": "b85e59109719298a9c150c33f9e06ae58d06d6f53098503141ab410814a8497c",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 30,
+      "number": 31,
+      "name": "Spinning World",
+      "file": "baseline/031.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 4166,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 04; special families additionally inspected by source research agent",
+      "sourcePngSha256": "ccb744b408cf3dbd31d2ce173f2f6ec388c00373c816b33ac6f46192883140c1",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 31,
+      "number": 32,
+      "name": "Avalanche",
+      "file": "baseline/032.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 4299,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 04; special families additionally inspected by source research agent",
+      "sourcePngSha256": "88f2f1f2e70acb661a7d11b4e422ee285ce80aa295bcd24efb854faf5b97aba4",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 32,
+      "number": 33,
+      "name": "Lowrider",
+      "file": "baseline/033.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 4432,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "lowrider pickup",
+      "observations": "Low chassis and close-fitting wheel openings",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 04; special families additionally inspected by source research agent",
+      "sourcePngSha256": "f6e56cbeee63a3462d3f1bca8410392ae488e84343ec7536c537f9ab82776c04",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 33,
+      "number": 34,
+      "name": "Own Goal",
+      "file": "baseline/034.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 4566,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "finish platform vehicle",
+      "observations": "Road slab/finish marker above monster wheels",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 04; special families additionally inspected by source research agent",
+      "sourcePngSha256": "bd986a926befa9045fae8ee6d271362b0f5c2dc00548aa227be8c96b51fe00b0",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 34,
+      "number": 35,
+      "name": "Submarine",
+      "file": "baseline/035.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 4700,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 04; special families additionally inspected by source research agent",
+      "sourcePngSha256": "4f590d4c7c555253a10b000febe08180e87826bdf41029cbd050e0c2d2d95077",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 35,
+      "number": 36,
+      "name": "Control Room",
+      "file": "baseline/036.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 4834,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 04; special families additionally inspected by source research agent",
+      "sourcePngSha256": "dca12cbd624b14788f1a5b911d48fa353b05127fd089e3c18f92b41280035ca5",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 36,
+      "number": 37,
+      "name": "Ski Lift",
+      "file": "baseline/037.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 4961,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "suspended gondola",
+      "observations": "Cab hanging below overhead wheel",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 04; special families additionally inspected by source research agent",
+      "sourcePngSha256": "754d31539dd13ef65a16f15d8e2f9ba3e3c0162a1e1dd632698586fc4444dd24",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 37,
+      "number": 38,
+      "name": "Hamster Wheel",
+      "file": "baseline/038.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 5092,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 04; special families additionally inspected by source research agent",
+      "sourcePngSha256": "c3b454b435e42debc5f41200edca066c682751230238f267f9fb60dcc789df4f",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 38,
+      "number": 39,
+      "name": "Runway",
+      "file": "baseline/039.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 5224,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "winged limo",
+      "observations": "Long cab, side wings and tiny wheels",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 04; special families additionally inspected by source research agent",
+      "sourcePngSha256": "773e5f602ecafda503da78ad4ee10fb9954a66f51c57e606a2889b223eaebc59",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 39,
+      "number": 40,
+      "name": "Unicycle",
+      "file": "baseline/040.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 5358,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "single-wheel pod",
+      "observations": "High cube cab over one big wheel",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 04; special families additionally inspected by source research agent",
+      "sourcePngSha256": "cdbcb28bb166785c831535b093268f87054597a7721fbcd039a1025121a1179d",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 40,
+      "number": 41,
+      "name": "MC",
+      "file": "baseline/041.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 5490,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "inline-wheel pickup",
+      "observations": "Pickup cab on two inline oversized tires",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 05; special families additionally inspected by source research agent",
+      "sourcePngSha256": "98797b1f544646879500a5d3fa36da07e436f614b643f955542808113df9cf26",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 41,
+      "number": 42,
+      "name": "Seesaw",
+      "file": "baseline/042.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 5624,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 05; special families additionally inspected by source research agent",
+      "sourcePngSha256": "5bbbf568e81eb338293c4c3bc564cb66f641775e9dc281294ccbff06bf9b4d62",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 42,
+      "number": 43,
+      "name": "Excavator",
+      "file": "baseline/043.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 5751,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "wheeled excavator",
+      "observations": "Three axles, tall two-link boom and bucket",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 05; special families additionally inspected by source research agent",
+      "sourcePngSha256": "2aad645b11d97dc87755c8f0c22b734c3183dc7a202d06310b733abdd4652668",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 43,
+      "number": 44,
+      "name": "Disoriented",
+      "file": "baseline/044.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 5885,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "rotated pickup",
+      "observations": "View/terrain rotated; same truck direction logic",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 05; special families additionally inspected by source research agent",
+      "sourcePngSha256": "ff1491b83cdcba01dbdcd820a1056525d9ec117092dea6b0b14cb4fbc096cfea",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 44,
+      "number": 45,
+      "name": "Drive Level",
+      "file": "baseline/045.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 6020,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "moving level platform",
+      "observations": "Player truck and separate wheeled terrain platform",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 05; special families additionally inspected by source research agent",
+      "sourcePngSha256": "1188fbe4fee1226cbb0c56371057e73ce89c9bdff59ba03c5fed9a7ea4e0cd8d",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 45,
+      "number": 46,
+      "name": "Rotorise",
+      "file": "baseline/046.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 6154,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 05; special families additionally inspected by source research agent",
+      "sourcePngSha256": "7feda016763eeb7b0838ac2c6f06d32e5c1ae0ea6ef1b737877b30c7526391a3",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 46,
+      "number": 47,
+      "name": "Bbridge",
+      "file": "baseline/047.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 6288,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "hinged bridge vehicle",
+      "observations": "Bridge/road segment above wheels",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 05; special families additionally inspected by source research agent",
+      "sourcePngSha256": "158a3abd59f4a4f8f6aeb3b8b438cce9cbf92fcc10d515d10aaa82d33cdebf26",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 47,
+      "number": 48,
+      "name": "Flip Side",
+      "file": "baseline/048.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 6422,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 05; special families additionally inspected by source research agent",
+      "sourcePngSha256": "5480d84922801e126de1b5889966b7ef74b21ffd99595c4dc4affbbe4efa47c8",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 48,
+      "number": 49,
+      "name": "Wheelie",
+      "file": "baseline/049.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 6556,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 05; special families additionally inspected by source research agent",
+      "sourcePngSha256": "40726d0da1fab4c0270727bbd44ec0726d0ec54251c5f3b8605b191169b6698f",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 49,
+      "number": 50,
+      "name": "Flying Car",
+      "file": "baseline/050.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 6691,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "rocket-pod pickup",
+      "observations": "Symmetric side rocket housings",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 05; special families additionally inspected by source research agent",
+      "sourcePngSha256": "ca0502861566fa4f28069d05ed468e8543b6adbcc331fd4f38cb2a848838a690",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 50,
+      "number": 51,
+      "name": "Trike",
+      "file": "baseline/051.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 6825,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "long-fork trike",
+      "observations": "Raised cab with long fork and leading wheel",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 06; special families additionally inspected by source research agent",
+      "sourcePngSha256": "8801299b917d86c13bfe2acb856bf968fda7d99ee55fefef37818660315170d3",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 51,
+      "number": 52,
+      "name": "Ball Haul",
+      "file": "baseline/052.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 6959,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "cargo pickup",
+      "observations": "Open rear flatbed carrying loose ball",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 06; special families additionally inspected by source research agent",
+      "sourcePngSha256": "b1738c7694fda399153c09fe955ad5cf3b7188ddb9f4b01b39ebbf87f24b4149",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 52,
+      "number": 53,
+      "name": "Soccer",
+      "file": "baseline/053.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 7093,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "soccer platform vehicle",
+      "observations": "Soccer pitch and players above chassis",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 06; special families additionally inspected by source research agent",
+      "sourcePngSha256": "320a00f10fe33153b1f62d701badc29f70f1f24d7ddf548e60e5be3a323ab35f",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 53,
+      "number": 54,
+      "name": "Lift Off",
+      "file": "baseline/054.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 7226,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "dual-cab pod pickup",
+      "observations": "Two end cabins and center pod",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 06; special families additionally inspected by source research agent",
+      "sourcePngSha256": "1cb4af0ac113ca5f93d90a123588490b8de55df802e7f701d885a71322a8db6b",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 54,
+      "number": 55,
+      "name": "Parallel Parking",
+      "file": "baseline/055.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 7360,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 06; special families additionally inspected by source research agent",
+      "sourcePngSha256": "0496d8c2e98fd519173090160c6d21edaf6caf1f605f849d82c4221640fa3d81",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 55,
+      "number": 56,
+      "name": "Topple",
+      "file": "baseline/056.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 7492,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "long-fork pickup",
+      "observations": "Exposed long front/fork",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 06; special families additionally inspected by source research agent",
+      "sourcePngSha256": "b5b20b8a951991618c93610c58000ef31ead447a21d70ab22cd46209ceb23f48",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 56,
+      "number": 57,
+      "name": "Caterpillar",
+      "file": "baseline/057.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 7626,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "walking linkage",
+      "observations": "Wheelless cab linkage; retain pivots and no forced tire mesh",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 06; special families additionally inspected by source research agent",
+      "sourcePngSha256": "9566f86c944e012e01baa4a5e2b7a70b294debd38ea3abc671620d72d6f6b66f",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 57,
+      "number": 58,
+      "name": "Broken Bridge",
+      "file": "baseline/058.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 7760,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 06; special families additionally inspected by source research agent",
+      "sourcePngSha256": "6db62b471cdd151727f61c93d73ea6b6b14f59ef55d6037be5c3122f7e50e9a2",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 58,
+      "number": 59,
+      "name": "Unhinged",
+      "file": "baseline/059.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 7894,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 06; special families additionally inspected by source research agent",
+      "sourcePngSha256": "b166be05e310d48536fdcaf3b4d4fc3259c13e5199b3e3f4a6745f55f08abe45",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 59,
+      "number": 60,
+      "name": "Hopper",
+      "file": "baseline/060.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 8028,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 06; special families additionally inspected by source research agent",
+      "sourcePngSha256": "897f62c994c00b2b17a80dc504ddea1ba35993f0a105821a256413f2d19d8d68",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 60,
+      "number": 61,
+      "name": "Swing Door",
+      "file": "baseline/061.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 8163,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "exposed-chassis pickup",
+      "observations": "Open rear frame",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 07; special families additionally inspected by source research agent",
+      "sourcePngSha256": "5b755f27b6d5e319095a7fecac4ee1188ea8bc9a67c64a56f7feac751282c3f3",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 61,
+      "number": 62,
+      "name": "Extension",
+      "file": "baseline/062.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 8297,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "extending road vehicle",
+      "observations": "Road below player truck extends as mechanic",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 07; special families additionally inspected by source research agent",
+      "sourcePngSha256": "e6e79ae3e5720003b2a5aa9d9bb767da2fda395a067d68a9049afc9459f9e79f",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 62,
+      "number": 63,
+      "name": "Raft",
+      "file": "baseline/063.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 8432,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 07; special families additionally inspected by source research agent",
+      "sourcePngSha256": "6f06bc5b7030eeb3e13a6d6ade59324b9928516de0fd433ce4cc617a9eefa6a7",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 63,
+      "number": 64,
+      "name": "Max Height",
+      "file": "baseline/064.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 8566,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "tall-cab short-wheelbase",
+      "observations": "Tall rear-facing cab and long frame",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 07; special families additionally inspected by source research agent",
+      "sourcePngSha256": "8225a9003429e3d47addc4fc867c2afc06b2d4eb54dc20b1d5d67491e4666d61",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 64,
+      "number": 65,
+      "name": "Jump Hoops",
+      "file": "baseline/065.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 8698,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 07; special families additionally inspected by source research agent",
+      "sourcePngSha256": "b55103bf25bb6153e9992dfe6e3acc7a3bbc99b5e869d9095bc696609c0be62f",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 65,
+      "number": 66,
+      "name": "Log Lug",
+      "file": "baseline/066.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 8832,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "logging pickup",
+      "observations": "Loose upright log above flatbed",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 07; special families additionally inspected by source research agent",
+      "sourcePngSha256": "6732df8d2c259c4bdc89835daa680077fa6dade5ffb265c43e034acbad5cc2e2",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 66,
+      "number": 67,
+      "name": "Gravity Wave",
+      "file": "baseline/067.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 8965,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 07; special families additionally inspected by source research agent",
+      "sourcePngSha256": "2b6cff44bc3b880ff93f5f32dc83edf4b9743fbf6799387216c55fb972ededee",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 67,
+      "number": 68,
+      "name": "Flip the Table",
+      "file": "baseline/068.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 9099,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "long-fork pickup",
+      "observations": "Long protruding fork",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 07; special families additionally inspected by source research agent",
+      "sourcePngSha256": "641199c0c8544edbba56f9ab3c02edbbabbc00bd5857523826c9eeff8e69c6c2",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 68,
+      "number": 69,
+      "name": "Convertible",
+      "file": "baseline/069.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 9233,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "inverted-wheel pickup",
+      "observations": "Extra wheels over the roof",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 07; special families additionally inspected by source research agent",
+      "sourcePngSha256": "3e7f7fb630b2320c704c709ce4c6ed9cdf104f34f8b94d0936fbd101ccd5eba7",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 69,
+      "number": 70,
+      "name": "Mini Golf",
+      "file": "baseline/070.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 9366,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "golf-mast vehicle",
+      "observations": "Tall hammer/mast on small-wheel platform",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 07; special families additionally inspected by source research agent",
+      "sourcePngSha256": "6b609559515558efd1243ecf5e7d7991d64ae98030e6625ffd80563a94b36dd7",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 70,
+      "number": 71,
+      "name": "Cave In",
+      "file": "baseline/071.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 9500,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 08; special families additionally inspected by source research agent",
+      "sourcePngSha256": "2cc95d47465f36beb32c45f7594094e240d667991d50220a5f84a244b34fb641",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 71,
+      "number": 72,
+      "name": "Flying Carpet",
+      "file": "baseline/072.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 9634,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "hovering road platform",
+      "observations": "Player pickup with separate hovering terrain carrier",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 08; special families additionally inspected by source research agent",
+      "sourcePngSha256": "c817a31c84d1c109e6af17a57ffeb31610fb993ce363082049c6bc79af299eb4",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 72,
+      "number": 73,
+      "name": "Leg It",
+      "file": "baseline/073.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 9768,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "walking feet truck",
+      "observations": "Blue legs and white feet instead of wheels",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 08; special families additionally inspected by source research agent",
+      "sourcePngSha256": "f4e654bae894f7fb31ff264417dc5f517dfdad0afa78dd5ece8d3f03bd3b9402",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 73,
+      "number": 74,
+      "name": "The Miracle",
+      "file": "baseline/074.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 9902,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 08; special families additionally inspected by source research agent",
+      "sourcePngSha256": "83afcec3077fbc3dbec82d8f90e986af8ced393eebea1a469a5a80ef4f5f3627",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 74,
+      "number": 75,
+      "name": "Full Tilt",
+      "file": "baseline/075.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 10035,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 08; special families additionally inspected by source research agent",
+      "sourcePngSha256": "03ee53cf56d0b4de992271dc903b0e183275d879576d3d3d8a726abfe0983c38",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 75,
+      "number": 76,
+      "name": "Zero Gravity",
+      "file": "baseline/076.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 10164,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "mono-wheel pod pickup",
+      "observations": "Short center cab with pods on one large wheel",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 08; special families additionally inspected by source research agent",
+      "sourcePngSha256": "216b4b0bb9869ff1c5410faae55aee845c3b0a9d9c0da4cb2f3d783e44547196",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 76,
+      "number": 77,
+      "name": "Earthquake",
+      "file": "baseline/077.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 10294,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 08; special families additionally inspected by source research agent",
+      "sourcePngSha256": "fa5c69fa98702776da5cb2402a837134b43fd8c23368e07c27dd7b4e6746b73e",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 77,
+      "number": 78,
+      "name": "Hit a Snag",
+      "file": "baseline/078.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 10428,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "radial-wheel limo",
+      "observations": "Wheels on spokes around long cab",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 08; special families additionally inspected by source research agent",
+      "sourcePngSha256": "a8fc70b356e2d0f5b3effb183292d5fd5191d8aebda29a9b78cdb6a833777ff5",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 78,
+      "number": 79,
+      "name": "Death Spiral",
+      "file": "baseline/079.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 10560,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 08; special families additionally inspected by source research agent",
+      "sourcePngSha256": "9d818c5618ca88ccd18842f024967efbf61fd4fad9a41434799d724de977e861",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 79,
+      "number": 80,
+      "name": "Ferris Wheel",
+      "file": "baseline/080.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 10693,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 08; special families additionally inspected by source research agent",
+      "sourcePngSha256": "f91721c96b91c3aa6a5f067c3643159709a9a31016ace4f77fc5b6754a492f9d",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 80,
+      "number": 81,
+      "name": "Hammer Time",
+      "file": "baseline/081.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 10823,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "telescopic mast truck",
+      "observations": "High cab atop long vertical articulated frame",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 09; special families additionally inspected by source research agent",
+      "sourcePngSha256": "08cadd3d4f6b9b8435306b5260ad625c77a5ba6feec1af3a8abc9d04ee0d6c17",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 81,
+      "number": 82,
+      "name": "Speed Record",
+      "file": "baseline/082.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 10956,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "long-nose speed truck",
+      "observations": "Wide low high-speed chassis with long hood",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 09; special families additionally inspected by source research agent",
+      "sourcePngSha256": "0fc3700198b0a9435ad10be829b318418c79459da14955f16c1933ffd061c6d9",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 82,
+      "number": 83,
+      "name": "Car Trouble",
+      "file": "baseline/083.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 11090,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "canted-wheel pickup",
+      "observations": "Front wheels angled/pivoted",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 09; special families additionally inspected by source research agent",
+      "sourcePngSha256": "307a0f78107e78d383b44ef34ae8a14615d90bf21991e49a19b2c44689366fe6",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 83,
+      "number": 84,
+      "name": "Ride the Wave",
+      "file": "baseline/084.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 11223,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 09; special families additionally inspected by source research agent",
+      "sourcePngSha256": "e20c65a065a00fb06aafb615f027e14552dc298c2f8b46d4aa9e0133a73e133e",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 84,
+      "number": 85,
+      "name": "Stacked Odds",
+      "file": "baseline/085.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 11356,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "terrain platform carrier",
+      "observations": "Player truck atop independently wheeled terrain",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 09; special families additionally inspected by source research agent",
+      "sourcePngSha256": "ba112e9c82c91e78ba7d0050b40db6bfc73fc0b0ce403ffd3e0a0d7843d168e1",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 85,
+      "number": 86,
+      "name": "Break Down",
+      "file": "baseline/086.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 11488,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 09; special families additionally inspected by source research agent",
+      "sourcePngSha256": "d82e64e19eb17ea0e1c738ff83b64ff3bc68880b21a8ba526d83ab5eb9d7b195",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 86,
+      "number": 87,
+      "name": "The Plank",
+      "file": "baseline/087.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 11620,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 09; special families additionally inspected by source research agent",
+      "sourcePngSha256": "215f3abb9efff13f980c39ce0e526e79cf148f326d805b9145b9d0e0d93b56e7",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 87,
+      "number": 88,
+      "name": "Wrecking Ball",
+      "file": "baseline/088.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 11753,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "wrecking-mast truck",
+      "observations": "Heavy mast/boom mechanism",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 09; special families additionally inspected by source research agent",
+      "sourcePngSha256": "8998d590acb8f25871cdd928e3bca49f2d4cfbac640490e56ea1ae9223cc5b13",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 88,
+      "number": 89,
+      "name": "One Up",
+      "file": "baseline/089.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 11883,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 09; special families additionally inspected by source research agent",
+      "sourcePngSha256": "0864d89a68945e2f3f9022e734919c31e743f30f5446c16a2269c109ee32e0e8",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 89,
+      "number": 90,
+      "name": "Sneak Past",
+      "file": "baseline/090.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 12015,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 09; special families additionally inspected by source research agent",
+      "sourcePngSha256": "c1d77a5bccc02e76bc27583c23fc4ffb19da163b367db2c571b07c062d355dae",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 90,
+      "number": 91,
+      "name": "Water Wheel",
+      "file": "baseline/091.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 12149,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 10; special families additionally inspected by source research agent",
+      "sourcePngSha256": "c18ef0b1e83c04087e11992a388c793dc7e3e5396cdcf120cd560cb165d06b9e",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 91,
+      "number": 92,
+      "name": "Swing Set",
+      "file": "baseline/092.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 12282,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 10; special families additionally inspected by source research agent",
+      "sourcePngSha256": "4ed2634cdec91e44717af9208c8aa13b6968287a4e9f88838d8acca2058cb002",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 92,
+      "number": 93,
+      "name": "Bridge Switch",
+      "file": "baseline/093.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 12416,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 10; special families additionally inspected by source research agent",
+      "sourcePngSha256": "ae05f9d880fd536da33bc6aa1d3135ac5c7f53b07c9ac331561638e7be449a64",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 93,
+      "number": 94,
+      "name": "Half Loop",
+      "file": "baseline/094.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 12550,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 10; special families additionally inspected by source research agent",
+      "sourcePngSha256": "669f9bd702ab1c29b3789504df7c00072963a51c7764151aebe4c62584ba967c",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 94,
+      "number": 95,
+      "name": "Stilts",
+      "file": "baseline/095.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 12682,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "stilt-wheel truck",
+      "observations": "Separated wheels on very long vertical stilts",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 10; special families additionally inspected by source research agent",
+      "sourcePngSha256": "566a99448465ed80c967fea5aa797d8683f7f9b8536b158fdee25200e779a19a",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 95,
+      "number": 96,
+      "name": "Team Work",
+      "file": "baseline/096.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 12813,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "paired platform carrier",
+      "observations": "Player truck and tall wheeled platform",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 10; special families additionally inspected by source research agent",
+      "sourcePngSha256": "30813ad75e4725eb53de743588e68cee71bda78d3ff28bc53893c3f60aaba580",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 96,
+      "number": 97,
+      "name": "Two High",
+      "file": "baseline/097.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 12946,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 10; special families additionally inspected by source research agent",
+      "sourcePngSha256": "8aaa43f90206a6f1a0f122fac4b6de174c48f669632e03aaf754bc1a466efd67",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 97,
+      "number": 98,
+      "name": "Runaway",
+      "file": "baseline/098.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 13079,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 10; special families additionally inspected by source research agent",
+      "sourcePngSha256": "705ea50fca02f3d46afe075966c2e803127656ca66c634fa78dbf53dc9380ed1",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 98,
+      "number": 99,
+      "name": "The Cube",
+      "file": "baseline/099.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 13208,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 10; special families additionally inspected by source research agent",
+      "sourcePngSha256": "c8692ad5a1bd8373960a2f302a80aac6008b94fe152b38c2fb6320d152aa2ab4",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    },
+    {
+      "index": 99,
+      "number": 100,
+      "name": "So Much Win",
+      "file": "baseline/100.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 13341,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "family": "standard monster pickup",
+      "observations": "Retain chunky tire radius, suspension and body proportions",
+      "viewed": true,
+      "viewMethod": "Root inspected full-scene contact sheet 10; special families additionally inspected by source research agent",
+      "sourcePngSha256": "0fcf42f82e8f4eaab204ed289d05ffd41b68666380bbb02afacca6833286abd7",
+      "donorStrategy": "New modular CC0 toy truck body/rims fitted to existing assembly; preserve unique mechanism"
+    }
+  ],
+  "distinctVisualFamilies": 52,
+  "viewedLevelCount": 100,
+  "physicalDeviceTest": false
+}
