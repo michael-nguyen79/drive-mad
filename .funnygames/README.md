@@ -9,3 +9,11 @@ Game progression keeps the original Emscripten IDBFS mount and database `/sandbo
 The source starts directly in level 1. ArrowRight, D or X drives forward; ArrowLeft, A or Z reverses. The canvas Pause icon, then Menu, opens the real level menu. The production runtime exposes `Module._get_app_inited()` for startup verification. Release browser checks drive level 1 through the real keyboard controls, inspect the level menu's unlocked progression and select an available level through its DOM rather than invoking native gameplay functions.
 
 Pull requests build, package and smoke-test the artifact without production secrets. Only a push to `main` calls the shared immutable publisher, which publishes the exact checked artifact.
+
+## Balanced rendering
+
+Staging caps render DPR at 1.5 while preserving lower native DPR and the original antialiasing request. CSS playfield size and input coordinates retain their existing behavior. Native DPR lookup, ordinary resize and the Emscripten high-DPI fullscreen strategy share one render-DPR helper. Fullscreen entry/exit keeps the existing delayed resize notification and removes the second notification that hardcoded DPR 1.
+
+Canvas width/height are assigned only when their integer backing dimensions change, including at fractional DPR. Explicit `informC`/initialization notifications and overlay styling are retained. The source-seam digests make the build fail if the reviewed upstream rendering functions change. Original HTML, WASM/data, physics, tick timing and `/sandbox` saves remain unchanged.
+
+CI additionally runs `node .funnygames/check-rendering.mjs .release/bundle` against the frozen artifact. It checks DPR 3 capped to 1.5 with AA, the unchanged-size guard, portrait/landscape, DOM/native fullscreen entry and exit, real keyboard gameplay, persisted progress and a trusted touch win. Local runs may select the pinned platform checkout with `FG_PLATFORM_DIR=/path/to/funny-games-infra`. `--public` checks the same bundle's public entrypoint after publication. Browser checks reject production credentials. Chromium emulation does not replace physical iPhone testing.
