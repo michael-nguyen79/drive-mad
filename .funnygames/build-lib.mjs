@@ -1,4 +1,5 @@
 import { createHash } from "node:crypto";
+import { adaptRendering } from "./rendering.mjs";
 export const assets = [
   {
     name: "index.wasm",
@@ -70,7 +71,7 @@ export function decodeRuntime(name, bytes) {
   return raw;
 }
 export function adaptHtml(source, { releaseId, basePath }) {
-  let html = source.replace(
+  let html = adaptRendering(source).replace(
     "<head>",
     `<head>\n<base href="${basePath}">\n<meta name="funnygames-release" content="${releaseId}">`,
   );
