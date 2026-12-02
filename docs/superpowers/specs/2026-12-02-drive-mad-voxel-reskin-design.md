@@ -1,6 +1,6 @@
 # Drive Mad: vehicle/decor reskin, audio replacement and measured physics work
 
-Date: 2026-12-02. Status: proposed design awaiting user approval. Fresh-context builder check: nothing important left. Branch: `codex/drive-mad-voxel-reskin`, based on published Balanced commit `94c0759f79ba2d7396e215483ed6db1d7de7bff8`.
+Date: 2026-12-02. Status: approved by user 2026-12-02; implementation authorized. Fresh-context builder check: nothing important left. Branch: `codex/drive-mad-voxel-reskin`, based on published Balanced commit `94c0759f79ba2d7396e215483ed6db1d7de7bff8`.
 
 ## Intent and agreed direction
 
