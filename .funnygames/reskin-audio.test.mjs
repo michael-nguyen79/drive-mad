@@ -136,7 +136,7 @@ class Playback extends EventTarget {
   }
 }
 
-function page(storage = new Map()) {
+function page(storage = new Map(), presentation) {
   const html = adaptAudioHtml(sourceHtml);
   const button = Object.assign(new EventTarget(), {
     textContent: "",
@@ -146,11 +146,18 @@ function page(storage = new Map()) {
   });
   const playback = new Playback();
   const canvas = new EventTarget();
+  if (presentation) {
+    Object.assign(canvas, {
+      requestFullscreen: presentation.requestFullscreen,
+      webkitRequestFullscreen: presentation.webkitRequestFullscreen,
+    });
+  }
   const document = Object.assign(new EventTarget(), {
     hidden: false,
     activeElement: canvas,
     getElementById(id) {
       if (id === "canvas") return canvas;
+      if (id === "canvas_border") return presentation;
       if (id === "funnygames-music" && html.match(/<audio\b[^>]+id="funnygames-music"/)) return playback;
       if (id === "funnygames-music-toggle" && html.match(/<button\b[^>]+id="funnygames-music-toggle"/)) return button;
       return null;
@@ -345,4 +352,51 @@ test("focused music control handles Enter and Space while movement stays with th
   keyboard(" ", {}, "keyup");
   assert.equal(playback.muted, false);
   assert.deepEqual(nativeKeys, ["ArrowRight", " ", " "], "a gameplay key release still reaches the game after focus moves");
+});
+
+test("fullscreen without a music control pauses playback until controls are available", async () => {
+  const { button, document, gameplay, key, playback } = page();
+  key();
+  gameplay(true);
+  await flush();
+  assert.equal(playback.paused, false);
+
+  document.webkitFullscreenElement = { contains: () => false };
+  fire(document, "webkitfullscreenchange");
+  assert.equal(playback.paused, true);
+  key();
+  assert.equal(playback.starts, 1);
+
+  document.webkitFullscreenElement = null;
+  fire(document, "webkitfullscreenchange");
+  await flush();
+  assert.equal(playback.paused, false);
+  assert.equal(playback.starts, 2);
+
+  document.fullscreenElement = { contains: (element) => element === button };
+  fire(document, "fullscreenchange");
+  assert.equal(playback.paused, false);
+  assert.equal(playback.starts, 2);
+});
+
+
+test("fullscreen requested on the native canvas presents the canvas and music control together", async () => {
+  const requests = [];
+  const presentation = {
+    requestFullscreen(options) {
+      requests.push({ target: this, options });
+      return Promise.resolve();
+    },
+    webkitRequestFullscreen(keyboard) {
+      requests.push({ target: this, keyboard });
+    },
+  };
+  const { canvas } = page(new Map(), presentation);
+  const options = { navigationUI: "hide" };
+  await canvas.requestFullscreen(options);
+  canvas.webkitRequestFullscreen(1);
+  assert.deepEqual(requests, [
+    { target: presentation, options },
+    { target: presentation, keyboard: 1 },
+  ]);
 });

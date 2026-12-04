@@ -30,10 +30,12 @@ function installMusic() {
   const player = document.getElementById("funnygames-music");
   const button = document.getElementById("funnygames-music-toggle");
   const canvas = document.getElementById("canvas");
+  const presentation = document.getElementById("canvas_border");
   const preference = "funnygames.drive-mad.music-muted";
   const activationKeys = new Set();
   let active = false;
   let pageShown = true;
+  let fullscreenWithoutControl = false;
   let needsGesture = true;
   let pending = false;
   let pauseRevision = 0;
@@ -44,7 +46,7 @@ function installMusic() {
   } catch {}
 
   function syncPlayback() {
-    if (!active || !pageShown || document.hidden || muted) {
+    if (!active || !pageShown || document.hidden || muted || fullscreenWithoutControl) {
       if (!player.paused) {
         pauseRevision++;
         player.pause();
@@ -69,6 +71,21 @@ function installMusic() {
     player.muted = muted;
     button.textContent = muted ? "Music off" : "Music on";
     button.setAttribute("aria-pressed", String(!muted));
+  }
+
+  function syncFullscreenControl() {
+    const fullscreen = document.fullscreenElement || document.webkitFullscreenElement;
+    fullscreenWithoutControl = Boolean(fullscreen && !fullscreen.contains(button));
+    syncPlayback();
+  }
+
+  // Both direct requests and the Emscripten strategy call the canvas instance.
+  // Present the existing container while the strategy still measures and
+  // resizes the original canvas.
+  for (const method of ["requestFullscreen", "webkitRequestFullscreen"]) {
+    if (typeof presentation?.[method] === "function" && typeof canvas[method] === "function") {
+      canvas[method] = presentation[method].bind(presentation);
+    }
   }
 
   function observeGesture(event) {
@@ -134,6 +151,8 @@ function installMusic() {
     syncPlayback();
   });
   document.addEventListener("visibilitychange", syncPlayback);
+  document.addEventListener("fullscreenchange", syncFullscreenControl);
+  document.addEventListener("webkitfullscreenchange", syncFullscreenControl);
   window.addEventListener("pagehide", () => {
     pageShown = false;
     syncPlayback();
@@ -167,11 +186,15 @@ export function adaptAudioHtml(html) {
       state + `\n              document.dispatchEvent(new CustomEvent("funnygames-gameplay", { detail: ${!stopped} }));`,
     ));
   }
+  const webview = '          <div id="webview_content"></div>\n';
   const shell = '        <script type="text/javascript">\n          var pokiDebug = false;';
-  if (html.indexOf(shell) < 0 || html.indexOf(shell) !== html.lastIndexOf(shell)) {
+  const anchor = webview + "        </div>\n" + shell;
+  if (html.indexOf(anchor) < 0 || html.indexOf(anchor) !== html.lastIndexOf(anchor)) {
     throw new Error("Drive Mad audio control needs the gameplay shell");
   }
-  return html.replace(shell, `
+  return html.replace(anchor, webview + `
+          <button id="funnygames-music-toggle" type="button" aria-label="Music" aria-pressed="true">Music on</button>
+        </div>
     <style>
       #funnygames-music-toggle {
         position: fixed;
@@ -193,7 +216,6 @@ export function adaptAudioHtml(html) {
       }
     </style>
     <audio id="funnygames-music" src="${musicPath}" preload="none" loop hidden></audio>
-    <button id="funnygames-music-toggle" type="button" aria-label="Music" aria-pressed="true">Music on</button>
     ${controller}(${installMusic.toString()})();</script>
 ` + shell);
 }
