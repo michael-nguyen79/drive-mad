@@ -1,0 +1,2115 @@
+{
+  "entrypoint": "http://127.0.0.1:8791/releases/f422cac53e0dc678a9a39a8696475064969650bc-9000003-1/index.html",
+  "viewport": [
+    1280,
+    720
+  ],
+  "browser": "153.0.8010.12",
+  "qaOnly": true,
+  "qaUnlock": "Real menu presentation override in a disposable context; native level selection remains through menu clicks. Does not write production or user saves.",
+  "levels": [
+    {
+      "index": 0,
+      "number": 1,
+      "name": "First Gear",
+      "file": "reskin/001.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 143,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "dac9aeeae2b0103aa0612a6794ebb3ba321b7c744a166933e4e4bcd146a544dd",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 01; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 1,
+      "number": 2,
+      "name": "Back Up",
+      "file": "reskin/002.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 261,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "e3dddcccd46c8fe0c240e0123683a6d54a566fbfaad4af68e417b1ada7e1debb",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 01; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 2,
+      "number": 3,
+      "name": "Rope Bridge",
+      "file": "reskin/003.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 378,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "3c54e14ddd7e02d6d6a300200691ed66a63b79df3fc8695cb6ea7aaca57c52d5",
+      "family": "exposed-chassis pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 01; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 3,
+      "number": 4,
+      "name": "Ramp Up",
+      "file": "reskin/004.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 485,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "7846639755d731b88ffbb436e79323b40549506c5807ecb38ef367f8a7339536",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 01; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 4,
+      "number": 5,
+      "name": "Limo Ledge",
+      "file": "reskin/005.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 593,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "03fe869cddb20c3d5b30a39ef707c48cad30ac427310cd13d0b7172cf4874a38",
+      "family": "stretched monster limo",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 01; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 5,
+      "number": 6,
+      "name": "Smash Hit",
+      "file": "reskin/006.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 702,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "c093eeb7f1541e45d78f85c2b106caf540daa846bb14f2bcc58e1f8dab3112bb",
+      "family": "pickup on small wheels",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 01; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 6,
+      "number": 7,
+      "name": "Square Wheels",
+      "file": "reskin/007.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 822,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "b4ea715981621938eb5b7d2d22306da3d1ee7f87c1038802ce5804b40df7a461",
+      "family": "square-wheel pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 01; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 7,
+      "number": 8,
+      "name": "Loop the Loop",
+      "file": "reskin/008.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 944,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "66b1ee5675030ceeb9e172144ff8d3b46ccfdb4b4f8d4e7a8def1ac611204461",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 01; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 8,
+      "number": 9,
+      "name": "Slippery Slope",
+      "file": "reskin/009.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 1064,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "d449ab15a2755ebcc12d935b75cd392792d7a691878326d03b58e312191d7831",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 01; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 9,
+      "number": 10,
+      "name": "Tire Studs",
+      "file": "reskin/010.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 1186,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "79355a4bc5d66b56b218564ae3c09e654e9a858f2e4bd47a3733282ec2136f62",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 01; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 10,
+      "number": 11,
+      "name": "Draw Bridge",
+      "file": "reskin/011.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 1297,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "13a13d64db8c9ac31bddb5c48e874c094b63042ef975b0b57e63153baf004181",
+      "family": "pickup short bed",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 02; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 11,
+      "number": 12,
+      "name": "Rocket Car",
+      "file": "reskin/012.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 1418,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "d8b58f888a8fd464d480e69252aa0860a5ee06f9c01e009c435b2991632fb1ba",
+      "family": "rocket-pod pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 02; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 12,
+      "number": 13,
+      "name": "Go West",
+      "file": "reskin/013.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 1526,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "b26eb1d7d99549f0f2208e4b73bb625362db31792568209fba91a96ec540a8eb",
+      "family": "reverse-facing pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 02; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 13,
+      "number": 14,
+      "name": "Snow Plow",
+      "file": "reskin/014.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 1647,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "4263e94d96cd0249f42e0577d0fa8c414baad220f125df821ab51ea410468bfe",
+      "family": "snowplow",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 02; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 14,
+      "number": 15,
+      "name": "Full Swing",
+      "file": "reskin/015.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 1768,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "cd562d0aead18135614f646e823d761d254b61306065ba7d25e8c1a6454531a1",
+      "family": "suspended pendulum",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 02; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 15,
+      "number": 16,
+      "name": "Double Decker",
+      "file": "reskin/016.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 1879,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "b9f9a02788df1d201a5806d55898ca25542ef058acc39e215c9b49f730dab674",
+      "family": "double-decker cab",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 02; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 16,
+      "number": 17,
+      "name": "Truck Jump",
+      "file": "reskin/017.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 1991,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "1ab74e4ef7487c5647648aaf19932fe2535feb9c1089a29492aa0a1fa79fb61a",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 02; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 17,
+      "number": 18,
+      "name": "Tank",
+      "file": "reskin/018.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 2112,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "592ad760f333838cdb71e50f6517eba3e8b80ff57566da6c0e7dd8f39b55728a",
+      "family": "eight-wheel flat chassis",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 02; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 18,
+      "number": 19,
+      "name": "Trailer",
+      "file": "reskin/019.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 2231,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "6859b9c4bc01e9dbdb9c82380104c1b9ca6930d9bab9544f5fc0ad4d2440572b",
+      "family": "articulated trailer",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 02; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 19,
+      "number": 20,
+      "name": "Double Trouble",
+      "file": "reskin/020.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 2352,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "a5283c8bbb8f3348dfcd541a48853228e92a73762c337676d8eb7d4f5e5b9a4c",
+      "family": "paired pickups",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 02; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 20,
+      "number": 21,
+      "name": "Slam Dunk",
+      "file": "reskin/021.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 2474,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "017c5bcf4222fae5dd43074c7eba14788159eb1abe24373aa95fcbf2c1976a3f",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 03; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 21,
+      "number": 22,
+      "name": "Climbing Walls",
+      "file": "reskin/022.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 2593,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "09f5c46ba609665a1c3ff59066cbe051865de5550d64aeb3111b743957de3075",
+      "family": "double-pod pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 03; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 22,
+      "number": 23,
+      "name": "Mobile Home",
+      "file": "reskin/023.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 2716,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "7b501de32c85799d2b148e0b90a16ca87061175b52496aeedb6f9105170e925f",
+      "family": "mobile house",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 03; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 23,
+      "number": 24,
+      "name": "Mini",
+      "file": "reskin/024.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 2826,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "c258fa6604997bdf353741da168181fc4bd2d2d7ccdb4a4fc09fefe93092f625",
+      "family": "mini monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 03; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 24,
+      "number": 25,
+      "name": "Moon Buggy",
+      "file": "reskin/025.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 2948,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "9f374fb74a87a2f8fa601c83ec53c67b306722308ed3d50df9a6476b5cc62c94",
+      "family": "six-wheel cargo rover",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 03; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 25,
+      "number": 26,
+      "name": "Parking Garage",
+      "file": "reskin/026.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 3060,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "b9efc0b5f830df6a7d4d092e47cf519a56e08897294496b874735e1462524ae2",
+      "family": "small-wheel pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 03; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 26,
+      "number": 27,
+      "name": "Car Crusher",
+      "file": "reskin/027.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 3182,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "5e6c4c5481b49f34955676d693511c54bb660aedbb88e30eb7daf7e24054e2e7",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 03; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 27,
+      "number": 28,
+      "name": "DD",
+      "file": "reskin/028.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 3302,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "9cccf72656ef8266db5d17d48014fb7f7e7a421bfb17571011751947e3c7bee1",
+      "family": "flat side-view pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 03; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 28,
+      "number": 29,
+      "name": "Push Box",
+      "file": "reskin/029.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 3414,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "44402072ef7e43fecb4609c827c6c3ac11f4535c4cd1116151e6cf129116ed4a",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 03; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 29,
+      "number": 30,
+      "name": "Shredder",
+      "file": "reskin/030.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 3536,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "34e7f4c9f27717b41a3358420cf11e6a380a9c6f055a6c3c48e9b3aea2609ec2",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 03; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 30,
+      "number": 31,
+      "name": "Spinning World",
+      "file": "reskin/031.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 3656,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "117a6aa9ca61c076011852ba11c9f122ad5d87047220a11db34594ce778d671a",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 04; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 31,
+      "number": 32,
+      "name": "Avalanche",
+      "file": "reskin/032.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 3777,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "ede71816afa3eed2f6c4e0d9f7e3896483d845cbeeda880d7040b23bbbf97db4",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 04; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 32,
+      "number": 33,
+      "name": "Lowrider",
+      "file": "reskin/033.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 3883,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "68ce4269bbfb1e371095c4fe07ce650c6c5bc32d45f693b3e390beea3290d39d",
+      "family": "lowrider pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 04; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 33,
+      "number": 34,
+      "name": "Own Goal",
+      "file": "reskin/034.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 3988,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "b4c2604ed684fd9e87a10739ef26ff060ede0f3d9b71125683dc815abc5c7b79",
+      "family": "finish platform vehicle",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 04; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 34,
+      "number": 35,
+      "name": "Submarine",
+      "file": "reskin/035.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 4095,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "a03e20569a4f82145ff1847e431e9f8042f5a487e76c9159b8cca5f08d758386",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 04; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 35,
+      "number": 36,
+      "name": "Control Room",
+      "file": "reskin/036.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 4217,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "7223547bda7aa7ef338ab876fa5b1026fc76f7ced76b6b5d8216d50e255736b9",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 04; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 36,
+      "number": 37,
+      "name": "Ski Lift",
+      "file": "reskin/037.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 4338,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "bfdd9f96ba7b7aafde63f6704d30f2983e0a19a5573c7eb91ad29bc68680fef8",
+      "family": "suspended gondola",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 04; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 37,
+      "number": 38,
+      "name": "Hamster Wheel",
+      "file": "reskin/038.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 4462,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "f619d1de0081a96095a445225c414e33297ce57d41ca91525506aae61bcfa2af",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 04; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 38,
+      "number": 39,
+      "name": "Runway",
+      "file": "reskin/039.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 4584,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "eba44619e86281ae4d6a497c07250f9ede25f3d3908badc5c5dec1da1c3001d0",
+      "family": "winged limo",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 04; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 39,
+      "number": 40,
+      "name": "Unicycle",
+      "file": "reskin/040.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 4707,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "cf736c8fff6c3957f86e211cd3a333499f52fc06149c92305d449f69a52aa794",
+      "family": "single-wheel pod",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 04; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 40,
+      "number": 41,
+      "name": "MC",
+      "file": "reskin/041.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 4829,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "96b8daaf082fa5f60057708d742fd22d5eb9b8ee7b65c13a5731584e2173bb25",
+      "family": "inline-wheel pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 05; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 41,
+      "number": 42,
+      "name": "Seesaw",
+      "file": "reskin/042.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 4950,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "f5f2438cb2eb24a20b975b8267d5be410a448ab3e98ef6c11de669a49c2ce1ce",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 05; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 42,
+      "number": 43,
+      "name": "Excavator",
+      "file": "reskin/043.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 5061,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "53e9ea0077c2e90f2bdb93def77c70627064242bf903be2eb38577c5a28602a6",
+      "family": "wheeled excavator",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 05; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 43,
+      "number": 44,
+      "name": "Disoriented",
+      "file": "reskin/044.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 5173,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "e223dd1da217e247c2b0e1224a8f30022c2df9ed524f47d20464d75fe156513a",
+      "family": "rotated pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 05; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 44,
+      "number": 45,
+      "name": "Drive Level",
+      "file": "reskin/045.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 5296,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "9b1f81b9d14e895fc35c45e95d181515cb699223a23be29b9ff5aaf091c23168",
+      "family": "moving level platform",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 05; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 45,
+      "number": 46,
+      "name": "Rotorise",
+      "file": "reskin/046.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 5420,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "57f0477dd683862bd653e7a6ea9fe233c451aa591fc8f35872cf3e399deeac53",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 05; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 46,
+      "number": 47,
+      "name": "Bbridge",
+      "file": "reskin/047.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 5543,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "88fc73bb0d5aeb3e840bcbd09af581eaa63d861f7a6fc3cdf6b3835b8ae4d940",
+      "family": "hinged bridge vehicle",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 05; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 47,
+      "number": 48,
+      "name": "Flip Side",
+      "file": "reskin/048.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 5662,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "c925893a8d0546a8d9f6552c9e6693d0abf1ab8d92a181fe4c3479ba0ff4021f",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 05; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 48,
+      "number": 49,
+      "name": "Wheelie",
+      "file": "reskin/049.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 5774,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "1f8d9edb619438bf1357522f1b08190adfcd0505d830ec16561f437b3a6b9a0f",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 05; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 49,
+      "number": 50,
+      "name": "Flying Car",
+      "file": "reskin/050.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 5895,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "ddec47ae9d197ad067e8550707f4885444a120d709e9e8fa79c55bfa177bb1cd",
+      "family": "rocket-pod pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 05; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 50,
+      "number": 51,
+      "name": "Trike",
+      "file": "reskin/051.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 6016,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "85d807651891c6d0ffa925015054254f7bb412d2d06c5b1939f0af8727ab6dde",
+      "family": "long-fork trike",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 06; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 51,
+      "number": 52,
+      "name": "Ball Haul",
+      "file": "reskin/052.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 6138,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "189bdf9d1fa685e9260a61e46bcd11bc41226ffa99873bfc3117a67ad3d9ab99",
+      "family": "cargo pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 06; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 52,
+      "number": 53,
+      "name": "Soccer",
+      "file": "reskin/053.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 6260,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "43826bb61d09095a9ea4eb34f39b2f028464e35cbd58a521d81e50e5bb6c72a0",
+      "family": "soccer platform vehicle",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 06; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 53,
+      "number": 54,
+      "name": "Lift Off",
+      "file": "reskin/054.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 6378,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "8ec434bf8c844144ba407ec633e6cadad85ba48fad23f7a450133f3d9e5ac130",
+      "family": "dual-cab pod pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 06; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 54,
+      "number": 55,
+      "name": "Parallel Parking",
+      "file": "reskin/055.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 6483,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "1c3ed7d046a0ce3d165604295f40a5377ea5a546ddaf9552df7ddabd5e0b5bbf",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 06; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 55,
+      "number": 56,
+      "name": "Topple",
+      "file": "reskin/056.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 6598,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "07667fb9d1fd893ae11b227b4a2fc3d232c46d234e05e3e82f94f7de970b8096",
+      "family": "long-fork pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 06; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 56,
+      "number": 57,
+      "name": "Caterpillar",
+      "file": "reskin/057.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 6718,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "71d534af8b6fff7ecc8c87fc5753811aa6be4b5a9593e75de859bcc14d89fdd1",
+      "family": "walking linkage",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 06; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 57,
+      "number": 58,
+      "name": "Broken Bridge",
+      "file": "reskin/058.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 6830,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "087d5bf600d968954573854c8c3f95e6fdd02a155bec81bacab65dda73238a67",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 06; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 58,
+      "number": 59,
+      "name": "Unhinged",
+      "file": "reskin/059.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 6950,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "14af2ee55a75289c2f439c1fc63d29b87ba7c47c4625b0004ca474e04bc373ba",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 06; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 59,
+      "number": 60,
+      "name": "Hopper",
+      "file": "reskin/060.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 7072,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "913fba12ec4d07691aff92e47fa408a6f3505803b426d20764957cb009dffbb8",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 06; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 60,
+      "number": 61,
+      "name": "Swing Door",
+      "file": "reskin/061.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 7184,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "d66cff0cbc06165fa7ac96a4908f8711e3797db77baf99e1b6d4c4e79a5d993e",
+      "family": "exposed-chassis pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 07; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 61,
+      "number": 62,
+      "name": "Extension",
+      "file": "reskin/062.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 7305,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "9c9b88ccf56d953a86ddf5d1eb81188e9a5cc2e53989922b918a47f7e08de09a",
+      "family": "extending road vehicle",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 07; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 62,
+      "number": 63,
+      "name": "Raft",
+      "file": "reskin/063.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 7427,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "d73a1649aa32ccdf2e050b3b717e80705e82909325f6f054a78b011fc355191b",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 07; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 63,
+      "number": 64,
+      "name": "Max Height",
+      "file": "reskin/064.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 7550,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "a584e70087b36473ca64114e4254807a2abb75ca6047bbf2dfea7a6127f94326",
+      "family": "tall-cab short-wheelbase",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 07; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 64,
+      "number": 65,
+      "name": "Jump Hoops",
+      "file": "reskin/065.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 7672,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "0d8f2b381f896c71bd553940d7cd7d778edaaaf150f8805b6093b7c6f320720d",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 07; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 65,
+      "number": 66,
+      "name": "Log Lug",
+      "file": "reskin/066.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 7784,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "57d7fb8b9e581e2ce354cdf10f9b55bd9a0067fadd6e19de7b8abe1af05c60db",
+      "family": "logging pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 07; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 66,
+      "number": 67,
+      "name": "Gravity Wave",
+      "file": "reskin/067.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 7908,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "1f2edd3e6773317d480c25d29dda548bff71698668327d74479d52cc267cb857",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 07; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 67,
+      "number": 68,
+      "name": "Flip the Table",
+      "file": "reskin/068.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 8029,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "8ffc7acac899695ae7bd7e4f061495c93a7d2d998bf860dab53bc10fd58e8016",
+      "family": "long-fork pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 07; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 68,
+      "number": 69,
+      "name": "Convertible",
+      "file": "reskin/069.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 8151,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "123b427984c646c96acec5345f5a7c1b0ce928f24486c0e09e53048433450372",
+      "family": "inverted-wheel pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 07; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 69,
+      "number": 70,
+      "name": "Mini Golf",
+      "file": "reskin/070.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 8273,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "ff7a2eec3cb47432feeb25c176fea8e76cca1cf73fa9b5aa2f9ec77bd259d5ff",
+      "family": "golf-mast vehicle",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 07; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 70,
+      "number": 71,
+      "name": "Cave In",
+      "file": "reskin/071.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 8395,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "b8ef3686d96c0f319cbf72afe19a7765501e948bc140de9c9a059a8c58ca33ca",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 08; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 71,
+      "number": 72,
+      "name": "Flying Carpet",
+      "file": "reskin/072.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 8507,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "7401139259c649f2f431b436a05ad730fad332ad0a4d3efd48090a94dc92bb92",
+      "family": "hovering road platform",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 08; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 72,
+      "number": 73,
+      "name": "Leg It",
+      "file": "reskin/073.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 8629,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "65395accfe2bb61a8527da943a96b0769d8e5d75e4583062f6c656c3e6401c64",
+      "family": "walking feet truck",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 08; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 73,
+      "number": 74,
+      "name": "The Miracle",
+      "file": "reskin/074.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 8741,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "8337c6de62ee0fb2dd6ef6da8c9b60b53726834f32ff669189adf9e8b6f4d98e",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 08; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 74,
+      "number": 75,
+      "name": "Full Tilt",
+      "file": "reskin/075.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 8865,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "8e47db03d83ab827f0464712512d94f58579ae4bd3da15fb33b5a59130e254a2",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 08; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 75,
+      "number": 76,
+      "name": "Zero Gravity",
+      "file": "reskin/076.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 8988,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "3eccdfbd2e52039319b211b95e9868785b76fe2a4efe52b66d436e8508436681",
+      "family": "mono-wheel pod pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 08; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 76,
+      "number": 77,
+      "name": "Earthquake",
+      "file": "reskin/077.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 9113,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "fb1bcd28e0e1f37911ce4adb199dd770a70b0d6d701dc81fa96ba79e56bb3d7a",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 08; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 77,
+      "number": 78,
+      "name": "Hit a Snag",
+      "file": "reskin/078.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 9233,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "2b1d92973f94c9c8ab450643bdf33349aeed633ea5902517a49553af7af8c3ee",
+      "family": "radial-wheel limo",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 08; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 78,
+      "number": 79,
+      "name": "Death Spiral",
+      "file": "reskin/079.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 9356,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "6c908ff8963e86f06181ec314f3135ed79d0a4eed80bd70d4d31a8cc302a4e94",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 08; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 79,
+      "number": 80,
+      "name": "Ferris Wheel",
+      "file": "reskin/080.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 9468,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "05510d1a6af0b3748a51f5ac32826d324ff8fe66330f49822eb8d164e3997830",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 08; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 80,
+      "number": 81,
+      "name": "Hammer Time",
+      "file": "reskin/081.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 9588,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "9bf15a43ced7cc4a0fcf0e01cd432758768371638a81bcc92facc657882cc228",
+      "family": "telescopic mast truck",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 09; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 81,
+      "number": 82,
+      "name": "Speed Record",
+      "file": "reskin/082.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 9700,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "066d973b924aa666a11e0a542d3cbbea966589349aa834378cef2e8bd7493eaf",
+      "family": "long-nose speed truck",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 09; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 82,
+      "number": 83,
+      "name": "Car Trouble",
+      "file": "reskin/083.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 9823,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "de0b4ecfc93b258178da126b492ca054680713a3f1666b6483fb89ae1e35a3e7",
+      "family": "canted-wheel pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 09; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 83,
+      "number": 84,
+      "name": "Ride the Wave",
+      "file": "reskin/084.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 9956,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "c255e9a8202ff88b074ac14c7d6db3038915f9c7b2a143fdd907241a61fb2894",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 09; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 84,
+      "number": 85,
+      "name": "Stacked Odds",
+      "file": "reskin/085.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 10090,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "13dd8489e7fb120a073a17b615cc11c1117a9e7092de495d75a6627e44fe9b74",
+      "family": "terrain platform carrier",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 09; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 85,
+      "number": 86,
+      "name": "Break Down",
+      "file": "reskin/086.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 10223,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "91eadee91bbda2b85d71eb1edb13f12b81cf9e0f95dc544af32b7f4b07d0819f",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 09; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 86,
+      "number": 87,
+      "name": "The Plank",
+      "file": "reskin/087.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 10355,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "5078adf946c2a348580e10affcc7ff071009b77b22671bfb41eae1c76eb1e6bb",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 09; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 87,
+      "number": 88,
+      "name": "Wrecking Ball",
+      "file": "reskin/088.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 10488,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "ab67d5c785155378badb8dcd9a6f92e219ddb87cad4429f68a52ec45968275c6",
+      "family": "wrecking-mast truck",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 09; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 88,
+      "number": 89,
+      "name": "One Up",
+      "file": "reskin/089.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 10620,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "9d95cd57aecbc7bf13bad0e85290383031fb5a006a21c897023d9cd0b88d32c4",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 09; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 89,
+      "number": 90,
+      "name": "Sneak Past",
+      "file": "reskin/090.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 10754,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "ebe2cdb48b6bef92691c9521b30aea05f485a445533805c8e6a32eafce4f3868",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 09; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 90,
+      "number": 91,
+      "name": "Water Wheel",
+      "file": "reskin/091.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 10887,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "575bc2a83b0efdb66e0f90b713440ae71beac8acb43ded0cc77ac533944074da",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 10; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 91,
+      "number": 92,
+      "name": "Swing Set",
+      "file": "reskin/092.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 11020,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "ea04b1a6b687a0826272eb5d66d2dfc100c24d258ba9aca643afd9358f51ecea",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 10; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 92,
+      "number": 93,
+      "name": "Bridge Switch",
+      "file": "reskin/093.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 11151,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "0c5220781dc415f706e1043e6d1e96f621df94f03f440df4ca4ecc825bef2658",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 10; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 93,
+      "number": 94,
+      "name": "Half Loop",
+      "file": "reskin/094.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 11284,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "2a98f02caadae90a6cfd25d64e10d852e73d366bc0781dc514affe0be2d7ab43",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 10; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 94,
+      "number": 95,
+      "name": "Stilts",
+      "file": "reskin/095.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 11417,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "d9c248a9c32d5ce800c9ae93651bdfc01afc8b18d2943945b493f8bbbb25c9fc",
+      "family": "stilt-wheel truck",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 10; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 95,
+      "number": 96,
+      "name": "Team Work",
+      "file": "reskin/096.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 11551,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "beece414e18fcb3edba08bacba77a7bb8c4480e5c7ce8d8cd86222c4db33bac6",
+      "family": "paired platform carrier",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 10; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 96,
+      "number": 97,
+      "name": "Two High",
+      "file": "reskin/097.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 11661,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "f5cbf98304856ee7211d22c50a10ab39f28ef4683703476a95e844362a8c78ee",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 10; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 97,
+      "number": 98,
+      "name": "Runaway",
+      "file": "reskin/098.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 11783,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "2bf53563720e4d616b51144a147c7e07006d512cdd18a90b146b5431427d7b69",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 10; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 98,
+      "number": 99,
+      "name": "The Cube",
+      "file": "reskin/099.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 11903,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "187c3a71dbfb998c9b58ea04056f933d5fd9fc49e0191cbb072ef1f7036a1d71",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 10; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    },
+    {
+      "index": 99,
+      "number": 100,
+      "name": "So Much Win",
+      "file": "reskin/100.webp",
+      "runtime": {
+        "stopped": false,
+        "frame": 12024,
+        "lost": false,
+        "glError": 0,
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "errors": [],
+      "sourcePngSha256": "b076cf15861a27e30f91089f93b8465e6ae806bfe4ebc372aae14cd81f6d4fd8",
+      "family": "standard monster pickup",
+      "viewed": true,
+      "viewMethod": "Root visually inspected final full-scene contact sheet 10; full-resolution First Gear and combined First Gear/Moon Buggy/Excavator comparison also inspected."
+    }
+  ],
+  "sourceRevision": "f422cac53e0dc678a9a39a8696475064969650bc",
+  "gameDataSha256": "74c05c031f76687537cfc3f33f891b7bcc1b28548bc6b8e1034a545101f70314",
+  "captureScope": "100 starting configurations, not completion of all levels. Frozen local copy of the exact packaged content; final release identity differs but runtime data is hash-compared."
+}
