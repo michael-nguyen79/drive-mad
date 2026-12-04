@@ -1,0 +1,1612 @@
+{
+  "created": "2026-12-04T03:53:11.130Z",
+  "host": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "release": "27.2.0",
+    "cpu": "Apple M5"
+  },
+  "browser": "153.0.8010.12",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "deviceScaleFactor": 1,
+  "launchOptions": {
+    "headless": true,
+    "args": [
+      "--use-angle=swiftshader",
+      "--enable-unsafe-swiftshader"
+    ]
+  },
+  "runsPerBuildAndScenario": 2,
+  "builds": {
+    "balanced": {
+      "url": "http://127.0.0.1:8791/releases/94c0759f79ba2d7396e215483ed6db1d7de7bff8-46812284379-1/index.html",
+      "releaseId": "94c0759f79ba2d7396e215483ed6db1d7de7bff8-46812284379-1",
+      "files": {
+        "index.html": {
+          "bytes": 473249,
+          "sha256": "ad69c30dffa813aaa1fbcd0281c759a44f221039b92f36b9b6aa4599726a3742"
+        },
+        "runtime/index.wasm": {
+          "bytes": 1889790,
+          "sha256": "bac08f118aa21f4a80c9debbb442461e042a07cd8d145346918c425d26cf9f79"
+        },
+        "runtime/game.data": {
+          "bytes": 717057,
+          "sha256": "a47bc6d455d2d1997dd1093a73a046f1353a965eba3e2436baa4e338644d8c63"
+        }
+      }
+    },
+    "reskin": {
+      "url": "http://127.0.0.1:8791/releases/f422cac53e0dc678a9a39a8696475064969650bc-9000003-1/index.html",
+      "releaseId": "f422cac53e0dc678a9a39a8696475064969650bc-9000003-1",
+      "files": {
+        "index.html": {
+          "bytes": 479018,
+          "sha256": "999d9321c63d9f5ab9d04cc3e2d26812de999e0eeb4aa5fb4c87c9f8881487b5"
+        },
+        "runtime/index.wasm": {
+          "bytes": 1889790,
+          "sha256": "bac08f118aa21f4a80c9debbb442461e042a07cd8d145346918c425d26cf9f79"
+        },
+        "runtime/game.data": {
+          "bytes": 715959,
+          "sha256": "74c05c031f76687537cfc3f33f891b7bcc1b28548bc6b8e1034a545101f70314"
+        }
+      }
+    }
+  },
+  "results": [
+    {
+      "label": "balanced",
+      "scenario": {
+        "id": "brake-fail-retry",
+        "level": 1,
+        "name": "First Gear"
+      },
+      "run": 1,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {
+        "nativeFailure": true,
+        "nativeRetryResumed": true
+      },
+      "renderedFrames": 147,
+      "cadenceSamples": 144,
+      "cadenceMs": {
+        "median": 37.1,
+        "p95": 49.7
+      },
+      "mainLoopMs": {
+        "median": 1.7,
+        "p95": 3.2
+      },
+      "matricesPerFrame": {
+        "min": 97,
+        "max": 291
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 117
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 172
+        },
+        {
+          "type": "keydown",
+          "code": "ArrowLeft",
+          "trusted": true,
+          "frame": 172
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowLeft",
+          "trusted": true,
+          "frame": 367
+        },
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 404
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 444
+        }
+      ],
+      "traceFile": "balanced-brake-fail-retry-run1.json.gz"
+    },
+    {
+      "label": "reskin",
+      "scenario": {
+        "id": "brake-fail-retry",
+        "level": 1,
+        "name": "First Gear"
+      },
+      "run": 1,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {
+        "nativeFailure": true,
+        "nativeRetryResumed": true
+      },
+      "renderedFrames": 146,
+      "cadenceSamples": 143,
+      "cadenceMs": {
+        "median": 40.5,
+        "p95": 47.4
+      },
+      "mainLoopMs": {
+        "median": 1.7,
+        "p95": 3
+      },
+      "matricesPerFrame": {
+        "min": 97,
+        "max": 291
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 120
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 175
+        },
+        {
+          "type": "keydown",
+          "code": "ArrowLeft",
+          "trusted": true,
+          "frame": 175
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowLeft",
+          "trusted": true,
+          "frame": 370
+        },
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 407
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 447
+        }
+      ],
+      "traceFile": "reskin-brake-fail-retry-run1.json.gz"
+    },
+    {
+      "label": "balanced",
+      "scenario": {
+        "id": "jump-land",
+        "level": 4,
+        "name": "Ramp Up"
+      },
+      "run": 1,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {
+        "wheelRenderHeights": {
+          "lowBefore": 102.52304983139038,
+          "peak": {
+            "frame": 226,
+            "y": 109.02317428588867
+          },
+          "lowAfter": 102.50716781616211
+        }
+      },
+      "renderedFrames": 196,
+      "cadenceSamples": 195,
+      "cadenceMs": {
+        "median": 32.6,
+        "p95": 41.9
+      },
+      "mainLoopMs": {
+        "median": 1.5,
+        "p95": 2.6
+      },
+      "matricesPerFrame": {
+        "min": 108,
+        "max": 324
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 113
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 360
+        }
+      ],
+      "traceFile": "balanced-jump-land-run1.json.gz"
+    },
+    {
+      "label": "reskin",
+      "scenario": {
+        "id": "jump-land",
+        "level": 4,
+        "name": "Ramp Up"
+      },
+      "run": 1,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {
+        "wheelRenderHeights": {
+          "lowBefore": 102.78189039230347,
+          "peak": {
+            "frame": 223,
+            "y": 109.20135116577148
+          },
+          "lowAfter": 102.51425266265869
+        }
+      },
+      "renderedFrames": 186,
+      "cadenceSamples": 185,
+      "cadenceMs": {
+        "median": 35,
+        "p95": 46.8
+      },
+      "mainLoopMs": {
+        "median": 1.6,
+        "p95": 2.9
+      },
+      "matricesPerFrame": {
+        "min": 108,
+        "max": 324
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 118
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 365
+        }
+      ],
+      "traceFile": "reskin-jump-land-run1.json.gz"
+    },
+    {
+      "label": "balanced",
+      "scenario": {
+        "id": "square-wheels",
+        "level": 7,
+        "name": "Square Wheels",
+        "driveFrames": 130
+      },
+      "run": 1,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {},
+      "renderedFrames": 55,
+      "cadenceSamples": 54,
+      "cadenceMs": {
+        "median": 33,
+        "p95": 41.7
+      },
+      "mainLoopMs": {
+        "median": 1.4,
+        "p95": 2.2
+      },
+      "matricesPerFrame": {
+        "min": 98,
+        "max": 294
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 116
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 246
+        }
+      ],
+      "traceFile": "balanced-square-wheels-run1.json.gz"
+    },
+    {
+      "label": "reskin",
+      "scenario": {
+        "id": "square-wheels",
+        "level": 7,
+        "name": "Square Wheels",
+        "driveFrames": 130
+      },
+      "run": 1,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {},
+      "renderedFrames": 52,
+      "cadenceSamples": 51,
+      "cadenceMs": {
+        "median": 36.1,
+        "p95": 42.7
+      },
+      "mainLoopMs": {
+        "median": 1.4,
+        "p95": 2.5
+      },
+      "matricesPerFrame": {
+        "min": 98,
+        "max": 294
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 118
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 248
+        }
+      ],
+      "traceFile": "reskin-square-wheels-run1.json.gz"
+    },
+    {
+      "label": "balanced",
+      "scenario": {
+        "id": "articulated-trailer",
+        "level": 19,
+        "name": "Trailer",
+        "driveFrames": 165
+      },
+      "run": 1,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {},
+      "renderedFrames": 154,
+      "cadenceSamples": 153,
+      "cadenceMs": {
+        "median": 40.2,
+        "p95": 48.8
+      },
+      "mainLoopMs": {
+        "median": 2.9,
+        "p95": 5
+      },
+      "matricesPerFrame": {
+        "min": 137,
+        "max": 411
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 120
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 285
+        }
+      ],
+      "traceFile": "balanced-articulated-trailer-run1.json.gz"
+    },
+    {
+      "label": "reskin",
+      "scenario": {
+        "id": "articulated-trailer",
+        "level": 19,
+        "name": "Trailer",
+        "driveFrames": 165
+      },
+      "run": 1,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {},
+      "renderedFrames": 160,
+      "cadenceSamples": 159,
+      "cadenceMs": {
+        "median": 40.5,
+        "p95": 52.2
+      },
+      "mainLoopMs": {
+        "median": 2.9,
+        "p95": 4.3
+      },
+      "matricesPerFrame": {
+        "min": 137,
+        "max": 411
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 120
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 285
+        }
+      ],
+      "traceFile": "reskin-articulated-trailer-run1.json.gz"
+    },
+    {
+      "label": "balanced",
+      "scenario": {
+        "id": "rope-bridge",
+        "level": 3,
+        "name": "Rope Bridge",
+        "driveFrames": 205
+      },
+      "run": 1,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {},
+      "renderedFrames": 205,
+      "cadenceSamples": 204,
+      "cadenceMs": {
+        "median": 37.6,
+        "p95": 52.2
+      },
+      "mainLoopMs": {
+        "median": 2.9,
+        "p95": 5.2
+      },
+      "matricesPerFrame": {
+        "min": 115,
+        "max": 115
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 121
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 326
+        }
+      ],
+      "traceFile": "balanced-rope-bridge-run1.json.gz"
+    },
+    {
+      "label": "reskin",
+      "scenario": {
+        "id": "rope-bridge",
+        "level": 3,
+        "name": "Rope Bridge",
+        "driveFrames": 205
+      },
+      "run": 1,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {},
+      "renderedFrames": 140,
+      "cadenceSamples": 139,
+      "cadenceMs": {
+        "median": 59.6,
+        "p95": 92.4
+      },
+      "mainLoopMs": {
+        "median": 5.2,
+        "p95": 8.2
+      },
+      "matricesPerFrame": {
+        "min": 115,
+        "max": 345
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 119
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 324
+        }
+      ],
+      "traceFile": "reskin-rope-bridge-run1.json.gz"
+    },
+    {
+      "label": "balanced",
+      "scenario": {
+        "id": "tank-contact",
+        "level": 18,
+        "name": "Tank",
+        "driveFrames": 140
+      },
+      "run": 1,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {},
+      "renderedFrames": 140,
+      "cadenceSamples": 139,
+      "cadenceMs": {
+        "median": 43.3,
+        "p95": 51.7
+      },
+      "mainLoopMs": {
+        "median": 4.6,
+        "p95": 7.8
+      },
+      "matricesPerFrame": {
+        "min": 144,
+        "max": 144
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 106
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 246
+        }
+      ],
+      "traceFile": "balanced-tank-contact-run1.json.gz"
+    },
+    {
+      "label": "reskin",
+      "scenario": {
+        "id": "tank-contact",
+        "level": 18,
+        "name": "Tank",
+        "driveFrames": 140
+      },
+      "run": 1,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {},
+      "renderedFrames": 140,
+      "cadenceSamples": 139,
+      "cadenceMs": {
+        "median": 46.3,
+        "p95": 56.8
+      },
+      "mainLoopMs": {
+        "median": 5.9,
+        "p95": 7.8
+      },
+      "matricesPerFrame": {
+        "min": 144,
+        "max": 144
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 120
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 260
+        }
+      ],
+      "traceFile": "reskin-tank-contact-run1.json.gz"
+    },
+    {
+      "label": "balanced",
+      "scenario": {
+        "id": "excavator-contact",
+        "level": 43,
+        "name": "Excavator",
+        "driveFrames": 155
+      },
+      "run": 1,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {},
+      "renderedFrames": 155,
+      "cadenceSamples": 154,
+      "cadenceMs": {
+        "median": 39.2,
+        "p95": 44.8
+      },
+      "mainLoopMs": {
+        "median": 2.7,
+        "p95": 5.1
+      },
+      "matricesPerFrame": {
+        "min": 119,
+        "max": 119
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 118
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 273
+        }
+      ],
+      "traceFile": "balanced-excavator-contact-run1.json.gz"
+    },
+    {
+      "label": "reskin",
+      "scenario": {
+        "id": "excavator-contact",
+        "level": 43,
+        "name": "Excavator",
+        "driveFrames": 155
+      },
+      "run": 1,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {},
+      "renderedFrames": 155,
+      "cadenceSamples": 154,
+      "cadenceMs": {
+        "median": 40.5,
+        "p95": 45.8
+      },
+      "mainLoopMs": {
+        "median": 3.2,
+        "p95": 5.2
+      },
+      "matricesPerFrame": {
+        "min": 119,
+        "max": 119
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 114
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 269
+        }
+      ],
+      "traceFile": "reskin-excavator-contact-run1.json.gz"
+    },
+    {
+      "label": "reskin",
+      "scenario": {
+        "id": "brake-fail-retry",
+        "level": 1,
+        "name": "First Gear"
+      },
+      "run": 2,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {
+        "nativeFailure": true,
+        "nativeRetryResumed": true
+      },
+      "renderedFrames": 144,
+      "cadenceSamples": 141,
+      "cadenceMs": {
+        "median": 38.4,
+        "p95": 43.9
+      },
+      "mainLoopMs": {
+        "median": 1.6,
+        "p95": 2.5
+      },
+      "matricesPerFrame": {
+        "min": 97,
+        "max": 291
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 113
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 168
+        },
+        {
+          "type": "keydown",
+          "code": "ArrowLeft",
+          "trusted": true,
+          "frame": 168
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowLeft",
+          "trusted": true,
+          "frame": 363
+        },
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 395
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 435
+        }
+      ]
+    },
+    {
+      "label": "balanced",
+      "scenario": {
+        "id": "brake-fail-retry",
+        "level": 1,
+        "name": "First Gear"
+      },
+      "run": 2,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {
+        "nativeFailure": true,
+        "nativeRetryResumed": true
+      },
+      "renderedFrames": 149,
+      "cadenceSamples": 146,
+      "cadenceMs": {
+        "median": 35.8,
+        "p95": 42.2
+      },
+      "mainLoopMs": {
+        "median": 1.6,
+        "p95": 2.5
+      },
+      "matricesPerFrame": {
+        "min": 97,
+        "max": 291
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 109
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 164
+        },
+        {
+          "type": "keydown",
+          "code": "ArrowLeft",
+          "trusted": true,
+          "frame": 164
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowLeft",
+          "trusted": true,
+          "frame": 359
+        },
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 391
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 431
+        }
+      ]
+    },
+    {
+      "label": "reskin",
+      "scenario": {
+        "id": "jump-land",
+        "level": 4,
+        "name": "Ramp Up"
+      },
+      "run": 2,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {
+        "wheelRenderHeights": {
+          "lowBefore": 102.51038265228271,
+          "peak": {
+            "frame": 194,
+            "y": 109.58192491531372
+          },
+          "lowAfter": 102.48681163787842
+        }
+      },
+      "renderedFrames": 125,
+      "cadenceSamples": 124,
+      "cadenceMs": {
+        "median": 45.2,
+        "p95": 67.8
+      },
+      "mainLoopMs": {
+        "median": 2,
+        "p95": 3.6
+      },
+      "matricesPerFrame": {
+        "min": 108,
+        "max": 324
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 113
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 355
+        }
+      ]
+    },
+    {
+      "label": "balanced",
+      "scenario": {
+        "id": "jump-land",
+        "level": 4,
+        "name": "Ramp Up"
+      },
+      "run": 2,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {
+        "wheelRenderHeights": {
+          "lowBefore": 102.54451608657837,
+          "peak": {
+            "frame": 210,
+            "y": 109.64928817749023
+          },
+          "lowAfter": 102.51200103759766
+        }
+      },
+      "renderedFrames": 175,
+      "cadenceSamples": 174,
+      "cadenceMs": {
+        "median": 35.4,
+        "p95": 49.3
+      },
+      "mainLoopMs": {
+        "median": 1.6,
+        "p95": 3
+      },
+      "matricesPerFrame": {
+        "min": 108,
+        "max": 324
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 105
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 347
+        }
+      ]
+    },
+    {
+      "label": "reskin",
+      "scenario": {
+        "id": "square-wheels",
+        "level": 7,
+        "name": "Square Wheels",
+        "driveFrames": 130
+      },
+      "run": 2,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {},
+      "renderedFrames": 49,
+      "cadenceSamples": 48,
+      "cadenceMs": {
+        "median": 36.7,
+        "p95": 42.6
+      },
+      "mainLoopMs": {
+        "median": 1.5,
+        "p95": 2.6
+      },
+      "matricesPerFrame": {
+        "min": 98,
+        "max": 294
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 115
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 245
+        }
+      ]
+    },
+    {
+      "label": "balanced",
+      "scenario": {
+        "id": "square-wheels",
+        "level": 7,
+        "name": "Square Wheels",
+        "driveFrames": 130
+      },
+      "run": 2,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {},
+      "renderedFrames": 51,
+      "cadenceSamples": 50,
+      "cadenceMs": {
+        "median": 34.5,
+        "p95": 40
+      },
+      "mainLoopMs": {
+        "median": 1.4,
+        "p95": 2.4
+      },
+      "matricesPerFrame": {
+        "min": 98,
+        "max": 294
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 116
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 246
+        }
+      ]
+    },
+    {
+      "label": "reskin",
+      "scenario": {
+        "id": "articulated-trailer",
+        "level": 19,
+        "name": "Trailer",
+        "driveFrames": 165
+      },
+      "run": 2,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {},
+      "renderedFrames": 59,
+      "cadenceSamples": 58,
+      "cadenceMs": {
+        "median": 38.7,
+        "p95": 46.4
+      },
+      "mainLoopMs": {
+        "median": 3.1,
+        "p95": 4.8
+      },
+      "matricesPerFrame": {
+        "min": 137,
+        "max": 411
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 110
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 275
+        }
+      ]
+    },
+    {
+      "label": "balanced",
+      "scenario": {
+        "id": "articulated-trailer",
+        "level": 19,
+        "name": "Trailer",
+        "driveFrames": 165
+      },
+      "run": 2,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {},
+      "renderedFrames": 57,
+      "cadenceSamples": 56,
+      "cadenceMs": {
+        "median": 35.5,
+        "p95": 40.3
+      },
+      "mainLoopMs": {
+        "median": 2.8,
+        "p95": 4.8
+      },
+      "matricesPerFrame": {
+        "min": 137,
+        "max": 411
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 114
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 279
+        }
+      ]
+    },
+    {
+      "label": "reskin",
+      "scenario": {
+        "id": "rope-bridge",
+        "level": 3,
+        "name": "Rope Bridge",
+        "driveFrames": 205
+      },
+      "run": 2,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {},
+      "renderedFrames": 136,
+      "cadenceSamples": 135,
+      "cadenceMs": {
+        "median": 38.9,
+        "p95": 46.1
+      },
+      "mainLoopMs": {
+        "median": 2.8,
+        "p95": 4.5
+      },
+      "matricesPerFrame": {
+        "min": 115,
+        "max": 345
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 116
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 321
+        }
+      ]
+    },
+    {
+      "label": "balanced",
+      "scenario": {
+        "id": "rope-bridge",
+        "level": 3,
+        "name": "Rope Bridge",
+        "driveFrames": 205
+      },
+      "run": 2,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {},
+      "renderedFrames": 132,
+      "cadenceSamples": 131,
+      "cadenceMs": {
+        "median": 38.7,
+        "p95": 45.1
+      },
+      "mainLoopMs": {
+        "median": 2.8,
+        "p95": 4.4
+      },
+      "matricesPerFrame": {
+        "min": 115,
+        "max": 345
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 114
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 319
+        }
+      ]
+    },
+    {
+      "label": "reskin",
+      "scenario": {
+        "id": "tank-contact",
+        "level": 18,
+        "name": "Tank",
+        "driveFrames": 140
+      },
+      "run": 2,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {},
+      "renderedFrames": 140,
+      "cadenceSamples": 139,
+      "cadenceMs": {
+        "median": 46.2,
+        "p95": 56.9
+      },
+      "mainLoopMs": {
+        "median": 5.1,
+        "p95": 8.5
+      },
+      "matricesPerFrame": {
+        "min": 144,
+        "max": 144
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 113
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 253
+        }
+      ]
+    },
+    {
+      "label": "balanced",
+      "scenario": {
+        "id": "tank-contact",
+        "level": 18,
+        "name": "Tank",
+        "driveFrames": 140
+      },
+      "run": 2,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {},
+      "renderedFrames": 140,
+      "cadenceSamples": 139,
+      "cadenceMs": {
+        "median": 42.8,
+        "p95": 53.4
+      },
+      "mainLoopMs": {
+        "median": 4.6,
+        "p95": 6.9
+      },
+      "matricesPerFrame": {
+        "min": 144,
+        "max": 144
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 113
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 253
+        }
+      ]
+    },
+    {
+      "label": "reskin",
+      "scenario": {
+        "id": "excavator-contact",
+        "level": 43,
+        "name": "Excavator",
+        "driveFrames": 155
+      },
+      "run": 2,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {},
+      "renderedFrames": 155,
+      "cadenceSamples": 154,
+      "cadenceMs": {
+        "median": 39.9,
+        "p95": 45.1
+      },
+      "mainLoopMs": {
+        "median": 3,
+        "p95": 5
+      },
+      "matricesPerFrame": {
+        "min": 119,
+        "max": 119
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 116
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 271
+        }
+      ]
+    },
+    {
+      "label": "balanced",
+      "scenario": {
+        "id": "excavator-contact",
+        "level": 43,
+        "name": "Excavator",
+        "driveFrames": 155
+      },
+      "run": 2,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {},
+      "renderedFrames": 155,
+      "cadenceSamples": 154,
+      "cadenceMs": {
+        "median": 38.6,
+        "p95": 43.6
+      },
+      "mainLoopMs": {
+        "median": 2.8,
+        "p95": 4.9
+      },
+      "matricesPerFrame": {
+        "min": 119,
+        "max": 119
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 113
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 268
+        }
+      ]
+    }
+  ],
+  "saveUpgrade": {
+    "sameOrigin": "http://127.0.0.1:8791",
+    "oneContext": true,
+    "qaMenuUnlock": false,
+    "mount": "/sandbox",
+    "databaseVersion": 21,
+    "evidence": [
+      {
+        "step": "balanced-earned",
+        "path": "/releases/94c0759f79ba2d7396e215483ed6db1d7de7bff8-46812284379-1/index.html",
+        "completion": -1
+      },
+      {
+        "step": "candidate-upgrade",
+        "path": "/releases/f422cac53e0dc678a9a39a8696475064969650bc-9000003-1/index.html",
+        "completion": -1,
+        "selectedLevel": "Back Up"
+      },
+      {
+        "step": "candidate-reload",
+        "path": "/releases/f422cac53e0dc678a9a39a8696475064969650bc-9000003-1/index.html",
+        "completion": -1,
+        "selectedLevel": "Back Up"
+      }
+    ]
+  },
+  "runPurpose": "Behavior replays while other Chromium rendering checks shared the host. Use the isolated timing samples for cadence comparison."
+}
