@@ -99,3 +99,17 @@ PASS native pause, menu and one resume
 PASS visibility, loop rollover and mute persistence after reload
 PASS f422cac53e0dc678a9a39a8696475064969650bc-9000003-1 in webkit
 
+
+Shared request-completion smoke fix
+PASS drive-mad: exact-object nested startup/gameplay in portal frame, no failed assets or external requests
+
+Infra suite
+✔ the CLI rejects the former single-step publish command (34.379459ms)
+ℹ tests 98
+ℹ suites 0
+ℹ pass 98
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 33662.787333

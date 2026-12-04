@@ -32,7 +32,7 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           repository: michael-nguyen79/funny-games-infra
-          ref: cfe33ec6d1df1a47ff78f8bb4e7a7074a42ed6eb
+          ref: ddc74e30a61fda9ff1534cba02fd0c6c0ea6c60e
           path: .platform
           persist-credentials: false
       - name: Validate release adapter
@@ -68,12 +68,12 @@ jobs:
   publish:
     needs: build
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-    uses: michael-nguyen79/funny-games-infra/.github/workflows/publish-game.yml@cfe33ec6d1df1a47ff78f8bb4e7a7074a42ed6eb
+    uses: michael-nguyen79/funny-games-infra/.github/workflows/publish-game.yml@ddc74e30a61fda9ff1534cba02fd0c6c0ea6c60e
     with:
       game-id: drive-mad
       release-id: ${{ needs.build.outputs.release-id }}
       artifact-name: ${{ needs.build.outputs.artifact-name }}
-      tooling-ref: cfe33ec6d1df1a47ff78f8bb4e7a7074a42ed6eb
+      tooling-ref: ddc74e30a61fda9ff1534cba02fd0c6c0ea6c60e
     secrets:
       AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
       AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}

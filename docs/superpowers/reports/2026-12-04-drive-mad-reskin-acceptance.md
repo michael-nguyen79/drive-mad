@@ -82,6 +82,10 @@ No supported solver tuning interface or unnecessary executed wakeup operation wa
 
 The scoped independent follow-up through `a223155` marked all three Important findings resolved, with no material merge blocker remaining.
 
+## Shared smoke-check integration
+
+The final shared smoke check initially timed out on Chromium’s cached `networkidle` lifecycle state after iframe reload with music, although all HTTP requests had completed and both documents were loaded. An original Balanced control passed. The shared checker now observes actual HTTP request completion plus a 500 ms quiet window; media bodies are included, and existing page/HTTP/request/origin/release-path failures remain enforced. The same packaged reskin then passed the complete shared smoke check. Six focused regressions and all 98 infra tests passed, formatting passed, and a scoped GPT-6.1 Sol high review found no material issue. The Drive Mad workflow pins merged infra tooling `ddc74e30a61fda9ff1534cba02fd0c6c0ea6c60e` from [infra PR #2](https://github.com/michael-nguyen79/funny-games-infra/pull/2).
+
 ## Release gate
 
 CI runs unit tests, builds once, freezes the artifact, smoke-tests it and runs rendering plus audio acceptance before upload. Only a main-branch push can publish. The existing publisher uploads immutable files, exercises the public game without credentials, rechecks bytes and creates the ready receipt last. It does not modify the portal's pinned catalog entry. The final publication status and playable immutable URL are reported from that run and its receipt.
