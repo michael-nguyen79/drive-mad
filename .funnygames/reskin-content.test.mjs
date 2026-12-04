@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -113,5 +114,36 @@ test("known stock art is selected by its virtual path and checksum, even with re
         ]),
       ),
     /stock.*checksum/i,
+  );
+});
+
+test("rubber lugs show raised highlights, retaining the accepted geometry, glue and orange hubs", () => {
+  const { replacements } = reskinContent(new Map([[path, source]]));
+  const { raw, prefabs, idOffset } = decodeGame(replacements.get(path));
+  const mask = createHash("sha256");
+  for (const id of [699, 707, 710, 740, 743, 747, 748, 750, 762, 763, 764]) {
+    const { start, end } = prefabs[id - idOffset].voxelSpan;
+    const bytes = raw.subarray(start, end);
+    mask.update(bytes.map((v) => (v & 128) | Number(Boolean(v & 127))));
+    if ([707, 710, 762, 763, 764].includes(id)) {
+      const top = bytes.subarray(1024, 1536);
+      assert.ok(
+        top.some((v) => (v & 127) === 3),
+        "charcoal tread highlight " + id,
+      );
+      assert.ok(
+        bytes.some((v) => (v & 127) === 2),
+        "dark sidewall " + id,
+      );
+    } else {
+      assert.ok(
+        bytes.some((v) => (v & 127) === 17),
+        "orange hub " + id,
+      );
+    }
+  }
+  assert.equal(
+    mask.digest("hex"),
+    "d9574e8264ed3171123348e70553d86bd09d4e9bf8b02e1735ef039e9af0901c",
   );
 });

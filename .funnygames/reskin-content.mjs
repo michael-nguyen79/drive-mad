@@ -85,7 +85,7 @@ function wheel(native) {
       return 0;
     if (radius < 1) return 17;
     if (radius < 2.5) return stamp === 5 ? 5 : 3;
-    return radius < 3.3 ? 2 : 1;
+    return 2;
   });
 }
 
@@ -154,7 +154,7 @@ function variantWheel(id, native) {
     const stamp = sample(models.wheel, donorX, donorY, z < 4 ? 0 : 5);
     if (radius < 1) return 17;
     if (radius < outer * 0.65) return stamp === 5 ? 5 : 3;
-    return radius < outer * 0.8 ? 2 : 1;
+    return 2;
   });
 }
 
@@ -176,7 +176,7 @@ function tread(id, native) {
       Math.min(5, z),
     );
     if (id === 763 && (native[i] & 127) >= 4) return 5; // Metal ice studs.
-    return stamp === 5 && y > 0 ? 3 : 1;
+    return stamp === 5 && y > 0 ? 3 : 2;
   });
 }
 
@@ -319,6 +319,14 @@ export function reskinContent(files) {
       continue;
     }
     const patch = applyModel(original, model, p.collider, vehicleColor);
+    if (treadIds.has(p.id)) {
+      // Each lug is turned around the wheel. The native +Y face points out
+      // along the tread, so its molded ridges remain visible through rotation.
+      for (let i = 2 * 512; i < 3 * 512; i++) {
+        if ((patch[i] & 127) === 2 && (original[i] & 127) >= 2)
+          patch[i] = (patch[i] & 128) | 3;
+      }
+    }
     const report = assertPhysicalShape(original, patch, p.collider);
     if (!report.added && !report.removed)
       throw Error("Expected native shape change in " + p.name);
