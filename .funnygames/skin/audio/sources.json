@@ -1,0 +1,262 @@
+{
+  "ffmpeg": "9.1 with libmp3lame",
+  "nativeWavRateHz": 24000,
+  "nativeWavBits": 16,
+  "sounds": [
+    {
+      "virtualPath": "/assets/sounds/36837_engine_no_click.wav",
+      "file": "sfx/36837_engine_no_click.wav",
+      "role": "engine loop",
+      "channels": 1,
+      "frames": 5997,
+      "peakDb": -13,
+      "source": {
+        "recipe": "regenerate.py",
+        "generator": "engine",
+        "sha256": "210fd52706f8d6451bab3dd185e1f72080ce63486213f161950c42a4f23c8b80"
+      },
+      "sha256": "22794ffffc83f57996cf195eca8c341e6a7960c99c0a3e64a3e611a77bd216d4"
+    },
+    {
+      "virtualPath": "/assets/sounds/188204_scrape.wav",
+      "file": "sfx/188204_scrape.wav",
+      "role": "surface scrape",
+      "channels": 1,
+      "frames": 15996,
+      "peakDb": -12,
+      "source": {
+        "recipe": "regenerate.py",
+        "generator": "scrape",
+        "sha256": "210fd52706f8d6451bab3dd185e1f72080ce63486213f161950c42a4f23c8b80"
+      },
+      "sha256": "f2cf430defd423bbad4765c4abdcd9ad1a48f6eb887ce8f1e1ecfd7f3583ca77"
+    },
+    {
+      "virtualPath": "/assets/sounds/78937_squeek.wav",
+      "file": "sfx/78937_squeek.wav",
+      "role": "tire squeak",
+      "channels": 1,
+      "frames": 5033,
+      "peakDb": -12,
+      "source": {
+        "recipe": "regenerate.py",
+        "generator": "squeak",
+        "sha256": "210fd52706f8d6451bab3dd185e1f72080ce63486213f161950c42a4f23c8b80"
+      },
+      "sha256": "da48508e70b06526801088330c146547cecba5e2e27508c630a59814e8492c8f"
+    },
+    {
+      "virtualPath": "/assets/sounds/257357_button.wav",
+      "file": "sfx/257357_button.wav",
+      "role": "mechanical button",
+      "channels": 1,
+      "frames": 660,
+      "peakDb": -13,
+      "source": {
+        "pack": "interface-sounds",
+        "member": "Audio/click_001.ogg",
+        "archiveSha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+        "sha256": "ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9"
+      },
+      "sha256": "e6b20c8b7041b43f04bc289c66c4a3cc847c73dceb2cc1ae12d73e5f4b6c86cf"
+    },
+    {
+      "virtualPath": "/assets/sounds/249929_splash1.wav",
+      "file": "sfx/249929_splash1.wav",
+      "role": "water splash",
+      "channels": 1,
+      "frames": 5830,
+      "peakDb": -10,
+      "source": {
+        "recipe": "regenerate.py",
+        "generator": "splash",
+        "sha256": "210fd52706f8d6451bab3dd185e1f72080ce63486213f161950c42a4f23c8b80"
+      },
+      "sha256": "a5153ff7ab757941f8b0f54da9c2026044e218eda4e5e6977ff60cea2730fb4b"
+    },
+    {
+      "virtualPath": "/assets/sounds/315935_bang.wav",
+      "file": "sfx/315935_bang.wav",
+      "role": "metal collision",
+      "channels": 1,
+      "frames": 26233,
+      "peakDb": -6,
+      "source": {
+        "pack": "impact-sounds",
+        "member": "Audio/impactPlate_heavy_003.ogg",
+        "archiveSha256": "029d734af1582474edf3a694d1b0cebc97c1c152f2f39fa34d4c2bafc5de77f8",
+        "sha256": "59775f8979a396c8a793b0a1db206d5bdc651eae808d858e9acaee8ebda5bc6d"
+      },
+      "sha256": "0b57a030427544e9693d1f0753d35d6e602eaa69249f5816ced3adda34395315"
+    },
+    {
+      "virtualPath": "/assets/sounds/floor6.wav",
+      "file": "sfx/floor6.wav",
+      "role": "surface impact",
+      "channels": 2,
+      "frames": 7745,
+      "peakDb": -10,
+      "source": {
+        "pack": "impact-sounds",
+        "member": "Audio/impactWood_medium_001.ogg",
+        "archiveSha256": "029d734af1582474edf3a694d1b0cebc97c1c152f2f39fa34d4c2bafc5de77f8",
+        "sha256": "15271dbe8e2872dbb0ff1aeb7b12b2d2b92b7c1951c88532b9ab9158c36dfc73"
+      },
+      "sha256": "9d8428749cd7d204ddf04ff12b38d8cfd36be65f43fcaae64651faffcb72b706"
+    },
+    {
+      "virtualPath": "/assets/sounds/399095_jump.wav",
+      "file": "sfx/399095_jump.wav",
+      "role": "jump",
+      "channels": 1,
+      "frames": 2667,
+      "peakDb": -12,
+      "source": {
+        "pack": "interface-sounds",
+        "member": "Audio/pluck_002.ogg",
+        "archiveSha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+        "sha256": "c977fe249ff42d1c93a552b33abc13a8399df3879fa510475426e5c4bbac1da9"
+      },
+      "sha256": "831cbc3e68c81506e189e90f3cb4b8ed89e4125fa25cc41b0ef493ca25e18524"
+    },
+    {
+      "virtualPath": "/assets/sounds/521481_camera.wav",
+      "file": "sfx/521481_camera.wav",
+      "role": "camera shutter",
+      "channels": 1,
+      "frames": 7694,
+      "peakDb": -13,
+      "source": {
+        "pack": "interface-sounds",
+        "member": "Audio/switch_004.ogg",
+        "archiveSha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+        "sha256": "541c19cc1ab712a9efc5765df602e7d0da09d9cafdd297ce1e19b092289fd62f"
+      },
+      "sha256": "2db7e8732afb5c3c7b9d2f3aea5f7bd250c310556d315658211f7a967ac5e0d4"
+    },
+    {
+      "virtualPath": "/assets/sounds/194795_ui_button.wav",
+      "file": "sfx/194795_ui_button.wav",
+      "role": "UI selection",
+      "channels": 1,
+      "frames": 1029,
+      "peakDb": -13,
+      "source": {
+        "pack": "interface-sounds",
+        "member": "Audio/select_001.ogg",
+        "archiveSha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+        "sha256": "aec0c31ea934a35936ae0d2ab8fac8123c93aa5647f935853a58dbaf90278b7a"
+      },
+      "sha256": "21da798ad685b3897562bae8ea36c29e72892ebb4b6fa8a74be5a9106497463b"
+    },
+    {
+      "virtualPath": "/assets/sounds/146721_ui_beep.wav",
+      "file": "sfx/146721_ui_beep.wav",
+      "role": "UI beep",
+      "channels": 1,
+      "frames": 2229,
+      "peakDb": -13,
+      "source": {
+        "pack": "interface-sounds",
+        "member": "Audio/select_003.ogg",
+        "archiveSha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+        "sha256": "9a612fd2f513d52a296906b41071c990f75defe56be3bee60d2d4e2423b51b8b"
+      },
+      "sha256": "74be8f763c139120cbc4a1a703aeb72d80154350a7d85de73989fad8001ff2c3"
+    },
+    {
+      "virtualPath": "/assets/sounds/chaching.wav",
+      "file": "sfx/chaching.wav",
+      "role": "reward jingle",
+      "channels": 1,
+      "frames": 24618,
+      "peakDb": -10,
+      "source": {
+        "pack": "music-jingles",
+        "member": "Audio/8-Bit jingles/jingles_NES08.ogg",
+        "archiveSha256": "b729ba57959bd58793d2c5cafa348aaf2655d354f3da35ec4729e03ec77197b8",
+        "sha256": "ed99f241626d54754c8e73af1b2e9146e04a4a4a6ba353671dd9f1501c6c8109"
+      },
+      "sha256": "1c2560a734c289e6a77fafd91c24172f3d2e120b6764ebc319979e067d387067"
+    },
+    {
+      "virtualPath": "/assets/sounds/363090_coin.wav",
+      "file": "sfx/363090_coin.wav",
+      "role": "coin pickup",
+      "channels": 1,
+      "frames": 2357,
+      "peakDb": -10,
+      "source": {
+        "pack": "interface-sounds",
+        "member": "Audio/pluck_001.ogg",
+        "archiveSha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+        "sha256": "be97ec4893a02d6eccfb678daa76c83e34cb2583b834ec2593d2641def739fa4"
+      },
+      "sha256": "7fb413dc635e55f7ceccf957583eb83524a371477d0edf575af7ad8f96cfda08"
+    },
+    {
+      "virtualPath": "/assets/sounds/coin02_band.wav",
+      "file": "sfx/coin02_band.wav",
+      "role": "coin flourish",
+      "channels": 1,
+      "frames": 5970,
+      "peakDb": -10,
+      "source": {
+        "pack": "music-jingles",
+        "member": "Audio/8-Bit jingles/jingles_NES14.ogg",
+        "archiveSha256": "b729ba57959bd58793d2c5cafa348aaf2655d354f3da35ec4729e03ec77197b8",
+        "sha256": "d1ccfd0aa466abe7240e7fb011390513c244884288b98366799bc763c6cff62d"
+      },
+      "sha256": "715da3de0c3af825633b457678a22c118e0c72a7bfafd38764485097360927e5"
+    },
+    {
+      "virtualPath": "/assets/sounds/error1.wav",
+      "file": "sfx/error1.wav",
+      "role": "error alert",
+      "channels": 2,
+      "frames": 5304,
+      "peakDb": -11,
+      "source": {
+        "pack": "interface-sounds",
+        "member": "Audio/error_006.ogg",
+        "archiveSha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+        "sha256": "a97513d7fd2b12b1210c423be943b4c1ab0e899b11db95855e9b74836e646ae0"
+      },
+      "sha256": "455ed65caebb3fa5f7a9537f55903fa266624a4993976b47dd313c32fb538bde"
+    }
+  ],
+  "music": {
+    "file": "level-1.mp3",
+    "releasePath": "audio/level-1.mp3",
+    "title": "Level 1",
+    "creator": "Juhani Junkala (SubspaceAudio)",
+    "sourceSeconds": 74.254,
+    "source": {
+      "pack": "5-chiptunes-action",
+      "member": "Juhani Junkala [Retro Game Music Pack] Level 1.wav",
+      "archiveSha256": "ea189990c0fb9a700187ccc740eda72400341a082305a163867467d96346460d",
+      "sha256": "6f79ae4c6f2b59baa62c46bcd264c9d157f5dca2c30845fabc3c5be4e2b64a43"
+    },
+    "ffmpegArgs": [
+      "-map_metadata",
+      "-1",
+      "-af",
+      "volume=-19dB",
+      "-ar",
+      "32000",
+      "-ac",
+      "2",
+      "-codec:a",
+      "libmp3lame",
+      "-b:a",
+      "64k",
+      "-write_xing",
+      "1",
+      "-metadata",
+      "title=Level 1",
+      "-metadata",
+      "artist=Juhani Junkala"
+    ],
+    "sha256": "57cd546faeda49b50b04331ffd657c901ad48c2819ce2032df021895c03ed144"
+  }
+}

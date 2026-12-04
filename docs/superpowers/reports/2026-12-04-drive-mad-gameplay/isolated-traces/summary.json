@@ -1,0 +1,2855 @@
+{
+  "created": "2026-12-04T04:00:39.611Z",
+  "host": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "release": "27.2.0",
+    "cpu": "Apple M5"
+  },
+  "browser": "153.0.8010.12",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "deviceScaleFactor": 1,
+  "launchOptions": {
+    "headless": true,
+    "args": [
+      "--use-angle=swiftshader",
+      "--enable-unsafe-swiftshader"
+    ]
+  },
+  "runsPerBuildAndScenario": 2,
+  "builds": {
+    "balanced": {
+      "url": "http://127.0.0.1:8791/releases/94c0759f79ba2d7396e215483ed6db1d7de7bff8-46812284379-1/index.html",
+      "releaseId": "94c0759f79ba2d7396e215483ed6db1d7de7bff8-46812284379-1",
+      "files": {
+        "index.html": {
+          "bytes": 473249,
+          "sha256": "ad69c30dffa813aaa1fbcd0281c759a44f221039b92f36b9b6aa4599726a3742"
+        },
+        "runtime/index.wasm": {
+          "bytes": 1889790,
+          "sha256": "bac08f118aa21f4a80c9debbb442461e042a07cd8d145346918c425d26cf9f79"
+        },
+        "runtime/game.data": {
+          "bytes": 717057,
+          "sha256": "a47bc6d455d2d1997dd1093a73a046f1353a965eba3e2436baa4e338644d8c63"
+        }
+      }
+    },
+    "reskin": {
+      "url": "http://127.0.0.1:8791/releases/f422cac53e0dc678a9a39a8696475064969650bc-9000003-1/index.html",
+      "releaseId": "f422cac53e0dc678a9a39a8696475064969650bc-9000003-1",
+      "files": {
+        "index.html": {
+          "bytes": 479018,
+          "sha256": "999d9321c63d9f5ab9d04cc3e2d26812de999e0eeb4aa5fb4c87c9f8881487b5"
+        },
+        "runtime/index.wasm": {
+          "bytes": 1889790,
+          "sha256": "bac08f118aa21f4a80c9debbb442461e042a07cd8d145346918c425d26cf9f79"
+        },
+        "runtime/game.data": {
+          "bytes": 715959,
+          "sha256": "74c05c031f76687537cfc3f33f891b7bcc1b28548bc6b8e1034a545101f70314"
+        }
+      }
+    }
+  },
+  "results": [
+    {
+      "label": "balanced",
+      "scenario": {
+        "id": "brake-fail-retry",
+        "level": 1,
+        "name": "First Gear"
+      },
+      "run": 1,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {
+        "nativeFailure": true,
+        "nativeRetryResumed": true,
+        "reversal": {
+          "furthest": 4.7440683245658875,
+          "finalX": 2.0434377305209637,
+          "retreat": 2.700630594044924
+        }
+      },
+      "renderedFrames": 155,
+      "cadenceSamples": 152,
+      "cadenceMs": {
+        "median": 21.4,
+        "p95": 23.7
+      },
+      "mainLoopMs": {
+        "median": 0.8,
+        "p95": 1.5
+      },
+      "matricesPerFrame": {
+        "min": 97,
+        "max": 291
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 118
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 138
+        },
+        {
+          "type": "keydown",
+          "code": "ArrowLeft",
+          "trusted": true,
+          "frame": 138
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowLeft",
+          "trusted": true,
+          "frame": 333
+        },
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 365
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 405
+        }
+      ],
+      "modelCenters": [
+        {
+          "frame": 119,
+          "time": 4028.2000000001863,
+          "segment": "accelerate",
+          "x": 3.514500930905342,
+          "y": 102.5130500793457,
+          "z": 2.5625
+        },
+        {
+          "frame": 127,
+          "time": 4198.800000000279,
+          "segment": "accelerate",
+          "x": 3.689986251294613,
+          "y": 102.5225658416748,
+          "z": 2.5625
+        },
+        {
+          "frame": 135,
+          "time": 4369.600000000093,
+          "segment": "accelerate",
+          "x": 3.9739944338798523,
+          "y": 102.61367273330688,
+          "z": 2.5625
+        },
+        {
+          "frame": 143,
+          "time": 4540.800000000279,
+          "segment": "brake-and-reverse",
+          "x": 4.316582500934601,
+          "y": 102.67970657348633,
+          "z": 2.5625
+        },
+        {
+          "frame": 151,
+          "time": 4706.899999999907,
+          "segment": "brake-and-reverse",
+          "x": 4.6216490268707275,
+          "y": 102.52834558486938,
+          "z": 2.5625
+        },
+        {
+          "frame": 159,
+          "time": 4872.399999999907,
+          "segment": "brake-and-reverse",
+          "x": 4.7440683245658875,
+          "y": 102.61882829666138,
+          "z": 2.5625
+        },
+        {
+          "frame": 167,
+          "time": 5043.399999999907,
+          "segment": "brake-and-reverse",
+          "x": 4.613398611545563,
+          "y": 102.9036078453064,
+          "z": 2.5625
+        },
+        {
+          "frame": 175,
+          "time": 5216.300000000279,
+          "segment": "brake-and-reverse",
+          "x": 4.358073636889458,
+          "y": 103.17530727386475,
+          "z": 2.5625
+        },
+        {
+          "frame": 183,
+          "time": 5405.300000000279,
+          "segment": "brake-and-reverse",
+          "x": 4.005101412534714,
+          "y": 103.351243019104,
+          "z": 2.5625
+        },
+        {
+          "frame": 191,
+          "time": 5576.899999999907,
+          "segment": "brake-and-reverse",
+          "x": 3.5556048452854156,
+          "y": 103.43713188171387,
+          "z": 2.5625
+        },
+        {
+          "frame": 199,
+          "time": 5748.399999999907,
+          "segment": "brake-and-reverse",
+          "x": 3.220440849661827,
+          "y": 103.4951400756836,
+          "z": 2.5625
+        },
+        {
+          "frame": 207,
+          "time": 5929.600000000093,
+          "segment": "brake-and-reverse",
+          "x": 2.868177831172943,
+          "y": 103.45165967941284,
+          "z": 2.5625
+        },
+        {
+          "frame": 215,
+          "time": 6109.899999999907,
+          "segment": "brake-and-reverse",
+          "x": 2.5476983562111855,
+          "y": 103.26770401000977,
+          "z": 2.5625
+        },
+        {
+          "frame": 223,
+          "time": 6291.100000000093,
+          "segment": "brake-and-reverse",
+          "x": 2.1973379738628864,
+          "y": 102.90920639038086,
+          "z": 2.5625
+        },
+        {
+          "frame": 231,
+          "time": 6469.300000000279,
+          "segment": "brake-and-reverse",
+          "x": 2.0434377305209637,
+          "y": 102.62186765670776,
+          "z": 2.531771093606949
+        },
+        {
+          "frame": 367,
+          "time": 8907.30000000028,
+          "segment": "accelerate-after-retry",
+          "x": 3.51759772002697,
+          "y": 102.51162195205688,
+          "z": 2.5625
+        },
+        {
+          "frame": 375,
+          "time": 9039.600000000093,
+          "segment": "accelerate-after-retry",
+          "x": 3.6618096455931664,
+          "y": 102.5175290107727,
+          "z": 2.5625
+        },
+        {
+          "frame": 383,
+          "time": 9204.5,
+          "segment": "accelerate-after-retry",
+          "x": 3.884748563170433,
+          "y": 102.57195281982422,
+          "z": 2.5625
+        },
+        {
+          "frame": 391,
+          "time": 9371.899999999907,
+          "segment": "accelerate-after-retry",
+          "x": 4.301185682415962,
+          "y": 102.71118402481079,
+          "z": 2.5625
+        },
+        {
+          "frame": 399,
+          "time": 9540.600000000093,
+          "segment": "accelerate-after-retry",
+          "x": 4.819767355918884,
+          "y": 102.77495813369751,
+          "z": 2.5625
+        }
+      ],
+      "traceFile": "balanced-brake-fail-retry-run1.json.gz",
+      "screenshots": []
+    },
+    {
+      "label": "reskin",
+      "scenario": {
+        "id": "brake-fail-retry",
+        "level": 1,
+        "name": "First Gear"
+      },
+      "run": 1,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {
+        "nativeFailure": true,
+        "nativeRetryResumed": true,
+        "reversal": {
+          "furthest": 4.86542247235775,
+          "finalX": 2.169001568108797,
+          "retreat": 2.696420904248953
+        }
+      },
+      "renderedFrames": 153,
+      "cadenceSamples": 150,
+      "cadenceMs": {
+        "median": 22.6,
+        "p95": 24.9
+      },
+      "mainLoopMs": {
+        "median": 0.9,
+        "p95": 1.5
+      },
+      "matricesPerFrame": {
+        "min": 97,
+        "max": 291
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 129
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 149
+        },
+        {
+          "type": "keydown",
+          "code": "ArrowLeft",
+          "trusted": true,
+          "frame": 149
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowLeft",
+          "trusted": true,
+          "frame": 344
+        },
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 376
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 416
+        }
+      ],
+      "modelCenters": [
+        {
+          "frame": 130,
+          "time": 3224.9000000003725,
+          "segment": "accelerate",
+          "x": 3.5049352943897247,
+          "y": 102.51378440856934,
+          "z": 2.5625
+        },
+        {
+          "frame": 138,
+          "time": 3403.7000000001863,
+          "segment": "accelerate",
+          "x": 3.694554552435875,
+          "y": 102.5218858718872,
+          "z": 2.5625
+        },
+        {
+          "frame": 146,
+          "time": 3588.4000000003725,
+          "segment": "accelerate",
+          "x": 4.026465639472008,
+          "y": 102.62983465194702,
+          "z": 2.5625
+        },
+        {
+          "frame": 154,
+          "time": 3782.2000000001863,
+          "segment": "brake-and-reverse",
+          "x": 4.41711051762104,
+          "y": 102.68866157531738,
+          "z": 2.5625
+        },
+        {
+          "frame": 162,
+          "time": 3964.600000000093,
+          "segment": "brake-and-reverse",
+          "x": 4.788211822509766,
+          "y": 102.56414890289307,
+          "z": 2.5625
+        },
+        {
+          "frame": 170,
+          "time": 4143.4000000003725,
+          "segment": "brake-and-reverse",
+          "x": 4.86542247235775,
+          "y": 102.67276191711426,
+          "z": 2.5625
+        },
+        {
+          "frame": 178,
+          "time": 4319.600000000093,
+          "segment": "brake-and-reverse",
+          "x": 4.718878269195557,
+          "y": 102.9584379196167,
+          "z": 2.5625
+        },
+        {
+          "frame": 186,
+          "time": 4495.300000000279,
+          "segment": "brake-and-reverse",
+          "x": 4.4377327263355255,
+          "y": 103.2118010520935,
+          "z": 2.5625
+        },
+        {
+          "frame": 194,
+          "time": 4673.800000000279,
+          "segment": "brake-and-reverse",
+          "x": 4.117431357502937,
+          "y": 103.33557510375977,
+          "z": 2.5625
+        },
+        {
+          "frame": 202,
+          "time": 4853.5,
+          "segment": "brake-and-reverse",
+          "x": 3.652597948908806,
+          "y": 103.42328405380249,
+          "z": 2.5625
+        },
+        {
+          "frame": 210,
+          "time": 5032.100000000093,
+          "segment": "brake-and-reverse",
+          "x": 3.280299127101898,
+          "y": 103.49947500228882,
+          "z": 2.5625
+        },
+        {
+          "frame": 218,
+          "time": 5228.4000000003725,
+          "segment": "brake-and-reverse",
+          "x": 2.930380143225193,
+          "y": 103.44769859313965,
+          "z": 2.5625
+        },
+        {
+          "frame": 226,
+          "time": 5421,
+          "segment": "brake-and-reverse",
+          "x": 2.547307200729847,
+          "y": 103.20383310317993,
+          "z": 2.5625
+        },
+        {
+          "frame": 234,
+          "time": 5614.200000000186,
+          "segment": "brake-and-reverse",
+          "x": 2.1904260870069265,
+          "y": 102.83560466766357,
+          "z": 2.5059218406677246
+        },
+        {
+          "frame": 242,
+          "time": 5811.800000000279,
+          "segment": "brake-and-reverse",
+          "x": 2.169001568108797,
+          "y": 102.53492450714111,
+          "z": 2.454232782125473
+        },
+        {
+          "frame": 378,
+          "time": 8269.80000000028,
+          "segment": "accelerate-after-retry",
+          "x": 3.51759772002697,
+          "y": 102.51162195205688,
+          "z": 2.5625
+        },
+        {
+          "frame": 386,
+          "time": 8406.5,
+          "segment": "accelerate-after-retry",
+          "x": 3.6618096455931664,
+          "y": 102.5175290107727,
+          "z": 2.5625
+        },
+        {
+          "frame": 394,
+          "time": 8590.100000000093,
+          "segment": "accelerate-after-retry",
+          "x": 3.994614228606224,
+          "y": 102.61352968215942,
+          "z": 2.5625
+        },
+        {
+          "frame": 402,
+          "time": 8773.400000000373,
+          "segment": "accelerate-after-retry",
+          "x": 4.503001376986504,
+          "y": 102.75008010864258,
+          "z": 2.5625
+        },
+        {
+          "frame": 410,
+          "time": 8960.100000000093,
+          "segment": "accelerate-after-retry",
+          "x": 5.1017371863126755,
+          "y": 102.76438236236572,
+          "z": 2.5625
+        }
+      ],
+      "traceFile": "reskin-brake-fail-retry-run1.json.gz",
+      "screenshots": []
+    },
+    {
+      "label": "balanced",
+      "scenario": {
+        "id": "rope-bridge",
+        "level": 3,
+        "name": "Rope Bridge",
+        "driveFrames": 205
+      },
+      "run": 1,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {},
+      "renderedFrames": 205,
+      "cadenceSamples": 204,
+      "cadenceMs": {
+        "median": 22.9,
+        "p95": 25
+      },
+      "mainLoopMs": {
+        "median": 1.4,
+        "p95": 2.6
+      },
+      "matricesPerFrame": {
+        "min": 115,
+        "max": 115
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 130
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 335
+        }
+      ],
+      "modelCenters": [
+        {
+          "frame": 131,
+          "time": 3238.1999999997206,
+          "segment": "drive",
+          "x": 3.5146508142352104,
+          "y": 102.51306772232056,
+          "z": 1.5625
+        },
+        {
+          "frame": 139,
+          "time": 3413.6999999997206,
+          "segment": "drive",
+          "x": 3.693041704595089,
+          "y": 102.52214336395264,
+          "z": 1.5625
+        },
+        {
+          "frame": 147,
+          "time": 3600,
+          "segment": "drive",
+          "x": 4.022022038698196,
+          "y": 102.62877178192139,
+          "z": 1.5625
+        },
+        {
+          "frame": 155,
+          "time": 3779.899999999907,
+          "segment": "drive",
+          "x": 4.508013680577278,
+          "y": 102.71417903900146,
+          "z": 1.5625
+        },
+        {
+          "frame": 163,
+          "time": 3959.5999999996275,
+          "segment": "drive",
+          "x": 5.082989156246185,
+          "y": 102.68945407867432,
+          "z": 1.5625
+        },
+        {
+          "frame": 171,
+          "time": 4140,
+          "segment": "drive",
+          "x": 5.785786956548691,
+          "y": 102.59847259521484,
+          "z": 1.5625
+        },
+        {
+          "frame": 179,
+          "time": 4322,
+          "segment": "drive",
+          "x": 6.565260499715805,
+          "y": 102.51302289962769,
+          "z": 1.5625
+        },
+        {
+          "frame": 187,
+          "time": 4507.799999999814,
+          "segment": "drive",
+          "x": 7.705282151699066,
+          "y": 102.48597431182861,
+          "z": 1.5625
+        },
+        {
+          "frame": 195,
+          "time": 4694.399999999907,
+          "segment": "drive",
+          "x": 8.870552122592926,
+          "y": 102.34291982650757,
+          "z": 1.5625
+        },
+        {
+          "frame": 203,
+          "time": 4881.399999999907,
+          "segment": "drive",
+          "x": 10.07940673828125,
+          "y": 102.00844955444336,
+          "z": 1.5625
+        },
+        {
+          "frame": 211,
+          "time": 5067.399999999907,
+          "segment": "drive",
+          "x": 11.358895480632782,
+          "y": 101.47281742095947,
+          "z": 1.5625000596046448
+        },
+        {
+          "frame": 219,
+          "time": 5258.5999999996275,
+          "segment": "drive",
+          "x": 13.209773123264313,
+          "y": 101.06774044036865,
+          "z": 1.562500186264515
+        },
+        {
+          "frame": 227,
+          "time": 5455.899999999907,
+          "segment": "drive",
+          "x": 15.265365540981293,
+          "y": 100.934006690979,
+          "z": 1.562500573694706
+        },
+        {
+          "frame": 235,
+          "time": 5650,
+          "segment": "drive",
+          "x": 17.751427173614502,
+          "y": 101.15859460830688,
+          "z": 1.5625011250376701
+        },
+        {
+          "frame": 243,
+          "time": 5845.399999999907,
+          "segment": "drive",
+          "x": 20.12461566925049,
+          "y": 102.00997686386108,
+          "z": 1.5636996775865555
+        },
+        {
+          "frame": 251,
+          "time": 6044.799999999814,
+          "segment": "drive",
+          "x": 21.625943183898926,
+          "y": 103.60931825637817,
+          "z": 1.5625255107879639
+        },
+        {
+          "frame": 259,
+          "time": 6242.0999999996275,
+          "segment": "drive",
+          "x": 23.073445320129395,
+          "y": 104.82284545898438,
+          "z": 1.562501609325409
+        },
+        {
+          "frame": 267,
+          "time": 6436,
+          "segment": "drive",
+          "x": 24.368428349494934,
+          "y": 105.61026048660278,
+          "z": 1.5625
+        },
+        {
+          "frame": 275,
+          "time": 6621.5999999996275,
+          "segment": "drive",
+          "x": 25.645909309387207,
+          "y": 106.122314453125,
+          "z": 1.5625
+        },
+        {
+          "frame": 283,
+          "time": 6789.399999999907,
+          "segment": "drive",
+          "x": 26.92205047607422,
+          "y": 106.30049180984497,
+          "z": 1.5625
+        },
+        {
+          "frame": 291,
+          "time": 6951.5,
+          "segment": "drive",
+          "x": 28.08133602142334,
+          "y": 106.1764030456543,
+          "z": 1.5625
+        },
+        {
+          "frame": 299,
+          "time": 7112.199999999721,
+          "segment": "drive",
+          "x": 29.010279655456543,
+          "y": 105.88113021850586,
+          "z": 1.5625
+        },
+        {
+          "frame": 307,
+          "time": 7271.899999999907,
+          "segment": "drive",
+          "x": 30.058871269226074,
+          "y": 105.3403091430664,
+          "z": 1.5625
+        },
+        {
+          "frame": 315,
+          "time": 7430.0999999996275,
+          "segment": "drive",
+          "x": 30.994483709335327,
+          "y": 104.67376804351807,
+          "z": 1.5625
+        },
+        {
+          "frame": 323,
+          "time": 7597.0999999996275,
+          "segment": "drive",
+          "x": 32.04653453826904,
+          "y": 103.71895599365234,
+          "z": 1.5625
+        },
+        {
+          "frame": 331,
+          "time": 7766.399999999907,
+          "segment": "drive",
+          "x": 33.33292317390442,
+          "y": 102.75000047683716,
+          "z": 1.5604742988944054
+        }
+      ],
+      "traceFile": "balanced-rope-bridge-run1.json.gz",
+      "screenshots": []
+    },
+    {
+      "label": "reskin",
+      "scenario": {
+        "id": "rope-bridge",
+        "level": 3,
+        "name": "Rope Bridge",
+        "driveFrames": 205
+      },
+      "run": 1,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {},
+      "renderedFrames": 205,
+      "cadenceSamples": 204,
+      "cadenceMs": {
+        "median": 23.2,
+        "p95": 25.2
+      },
+      "mainLoopMs": {
+        "median": 1.5,
+        "p95": 2.7
+      },
+      "matricesPerFrame": {
+        "min": 115,
+        "max": 115
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 130
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 335
+        }
+      ],
+      "modelCenters": [
+        {
+          "frame": 131,
+          "time": 3285,
+          "segment": "drive",
+          "x": 3.504931755363941,
+          "y": 102.51380109786987,
+          "z": 1.5625
+        },
+        {
+          "frame": 139,
+          "time": 3469.7999999998137,
+          "segment": "drive",
+          "x": 3.694406345486641,
+          "y": 102.52209186553955,
+          "z": 1.5625
+        },
+        {
+          "frame": 147,
+          "time": 3655,
+          "segment": "drive",
+          "x": 4.0258990079164505,
+          "y": 102.6297197341919,
+          "z": 1.5625
+        },
+        {
+          "frame": 155,
+          "time": 3840.1999999997206,
+          "segment": "drive",
+          "x": 4.514279246330261,
+          "y": 102.71691989898682,
+          "z": 1.5625
+        },
+        {
+          "frame": 163,
+          "time": 4024.399999999907,
+          "segment": "drive",
+          "x": 5.091866880655289,
+          "y": 102.69283819198608,
+          "z": 1.5625
+        },
+        {
+          "frame": 171,
+          "time": 4207.199999999721,
+          "segment": "drive",
+          "x": 5.797404497861862,
+          "y": 102.60396575927734,
+          "z": 1.5625
+        },
+        {
+          "frame": 179,
+          "time": 4395.100000000093,
+          "segment": "drive",
+          "x": 6.754277020692825,
+          "y": 102.51236867904663,
+          "z": 1.5625
+        },
+        {
+          "frame": 187,
+          "time": 4585.399999999907,
+          "segment": "drive",
+          "x": 7.826210290193558,
+          "y": 102.49370241165161,
+          "z": 1.5625
+        },
+        {
+          "frame": 195,
+          "time": 4776.799999999814,
+          "segment": "drive",
+          "x": 9.01561850309372,
+          "y": 102.35643815994263,
+          "z": 1.5625
+        },
+        {
+          "frame": 203,
+          "time": 4965.299999999814,
+          "segment": "drive",
+          "x": 10.346024990081787,
+          "y": 101.96530199050903,
+          "z": 1.5625
+        },
+        {
+          "frame": 211,
+          "time": 5150.799999999814,
+          "segment": "drive",
+          "x": 11.630550265312195,
+          "y": 101.41388177871704,
+          "z": 1.5624999403953552
+        },
+        {
+          "frame": 219,
+          "time": 5343,
+          "segment": "drive",
+          "x": 13.31167072057724,
+          "y": 101.02406644821167,
+          "z": 1.5624998211860657
+        },
+        {
+          "frame": 227,
+          "time": 5540.799999999814,
+          "segment": "drive",
+          "x": 15.554724037647247,
+          "y": 100.88320398330688,
+          "z": 1.562498763203621
+        },
+        {
+          "frame": 235,
+          "time": 5735,
+          "segment": "drive",
+          "x": 18.0490665435791,
+          "y": 101.09315633773804,
+          "z": 1.5624994710087776
+        },
+        {
+          "frame": 243,
+          "time": 5928.600000000093,
+          "segment": "drive",
+          "x": 20.099584341049194,
+          "y": 102.12043523788452,
+          "z": 1.561349295079708
+        },
+        {
+          "frame": 251,
+          "time": 6125.399999999907,
+          "segment": "drive",
+          "x": 21.836941599845886,
+          "y": 103.5954818725586,
+          "z": 1.5625345706939697
+        },
+        {
+          "frame": 259,
+          "time": 6319.699999999721,
+          "segment": "drive",
+          "x": 23.43772315979004,
+          "y": 104.73359775543213,
+          "z": 1.5625022053718567
+        },
+        {
+          "frame": 267,
+          "time": 6514.699999999721,
+          "segment": "drive",
+          "x": 24.941251754760742,
+          "y": 105.54602098464966,
+          "z": 1.5625
+        },
+        {
+          "frame": 275,
+          "time": 6700.600000000093,
+          "segment": "drive",
+          "x": 26.299939393997192,
+          "y": 105.98184585571289,
+          "z": 1.5625
+        },
+        {
+          "frame": 283,
+          "time": 6871.600000000093,
+          "segment": "drive",
+          "x": 27.52669906616211,
+          "y": 106.09630584716797,
+          "z": 1.5625
+        },
+        {
+          "frame": 291,
+          "time": 7037.799999999814,
+          "segment": "drive",
+          "x": 28.74818229675293,
+          "y": 105.96384859085083,
+          "z": 1.5625
+        },
+        {
+          "frame": 299,
+          "time": 7205.399999999907,
+          "segment": "drive",
+          "x": 29.97926914691925,
+          "y": 105.58636093139648,
+          "z": 1.5625
+        },
+        {
+          "frame": 307,
+          "time": 7373.5,
+          "segment": "drive",
+          "x": 31.221649050712585,
+          "y": 104.95211410522461,
+          "z": 1.5625
+        },
+        {
+          "frame": 315,
+          "time": 7545,
+          "segment": "drive",
+          "x": 32.608407735824585,
+          "y": 103.9545783996582,
+          "z": 1.5625
+        },
+        {
+          "frame": 323,
+          "time": 7721.100000000093,
+          "segment": "drive",
+          "x": 34.010791063308716,
+          "y": 103.20629072189331,
+          "z": 1.5626123920083046
+        },
+        {
+          "frame": 331,
+          "time": 7906.199999999721,
+          "segment": "drive",
+          "x": 35.39334201812744,
+          "y": 103.32823467254639,
+          "z": 1.5628097280859947
+        }
+      ],
+      "traceFile": "reskin-rope-bridge-run1.json.gz",
+      "screenshots": []
+    },
+    {
+      "label": "balanced",
+      "scenario": {
+        "id": "tank-contact",
+        "level": 18,
+        "name": "Tank",
+        "driveFrames": 140
+      },
+      "run": 1,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {},
+      "renderedFrames": 140,
+      "cadenceSamples": 139,
+      "cadenceMs": {
+        "median": 26.8,
+        "p95": 30
+      },
+      "mainLoopMs": {
+        "median": 4.1,
+        "p95": 4.4
+      },
+      "matricesPerFrame": {
+        "min": 144,
+        "max": 144
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 131
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 271
+        }
+      ],
+      "modelCenters": [
+        {
+          "frame": 132,
+          "time": 3390.399999999907,
+          "segment": "drive",
+          "x": 4.9328130185604095,
+          "y": 102.43750047683716,
+          "z": 2.5625
+        },
+        {
+          "frame": 140,
+          "time": 3587.5,
+          "segment": "drive",
+          "x": 5.10478812456131,
+          "y": 102.4375,
+          "z": 2.5625
+        },
+        {
+          "frame": 148,
+          "time": 3797.100000000093,
+          "segment": "drive",
+          "x": 5.481135725975037,
+          "y": 102.45986557006836,
+          "z": 2.5625
+        },
+        {
+          "frame": 156,
+          "time": 4001.600000000093,
+          "segment": "drive",
+          "x": 6.002568304538727,
+          "y": 102.51413011550903,
+          "z": 2.5625
+        },
+        {
+          "frame": 164,
+          "time": 4206.700000000186,
+          "segment": "drive",
+          "x": 6.6884505450725555,
+          "y": 102.43231582641602,
+          "z": 2.5625
+        },
+        {
+          "frame": 172,
+          "time": 4413.899999999907,
+          "segment": "drive",
+          "x": 7.5820969343185425,
+          "y": 102.33364868164062,
+          "z": 2.5625
+        },
+        {
+          "frame": 180,
+          "time": 4627.700000000186,
+          "segment": "drive",
+          "x": 8.641420304775238,
+          "y": 101.94625473022461,
+          "z": 2.5625
+        },
+        {
+          "frame": 188,
+          "time": 4841.5,
+          "segment": "drive",
+          "x": 9.666777491569519,
+          "y": 101.47005462646484,
+          "z": 2.5625
+        },
+        {
+          "frame": 196,
+          "time": 5057.700000000186,
+          "segment": "drive",
+          "x": 11.143888473510742,
+          "y": 101.4367446899414,
+          "z": 2.5625
+        },
+        {
+          "frame": 204,
+          "time": 5272.899999999907,
+          "segment": "drive",
+          "x": 13.076516211032867,
+          "y": 101.43745851516724,
+          "z": 2.5625
+        },
+        {
+          "frame": 212,
+          "time": 5486.799999999814,
+          "segment": "drive",
+          "x": 15.334658801555634,
+          "y": 101.476891040802,
+          "z": 2.5625
+        },
+        {
+          "frame": 220,
+          "time": 5703.100000000093,
+          "segment": "drive",
+          "x": 17.235154151916504,
+          "y": 101.98154830932617,
+          "z": 2.5625
+        },
+        {
+          "frame": 228,
+          "time": 5927.299999999814,
+          "segment": "drive",
+          "x": 18.508591651916504,
+          "y": 102.75372648239136,
+          "z": 2.5625
+        },
+        {
+          "frame": 236,
+          "time": 6162.100000000093,
+          "segment": "drive",
+          "x": 19.721546053886414,
+          "y": 102.82378005981445,
+          "z": 2.5625
+        },
+        {
+          "frame": 244,
+          "time": 6393,
+          "segment": "drive",
+          "x": 20.730417370796204,
+          "y": 102.85538482666016,
+          "z": 2.5625
+        },
+        {
+          "frame": 252,
+          "time": 6622.299999999814,
+          "segment": "drive",
+          "x": 21.790656089782715,
+          "y": 103.22178268432617,
+          "z": 2.5625
+        },
+        {
+          "frame": 260,
+          "time": 6834.899999999907,
+          "segment": "drive",
+          "x": 23.05989646911621,
+          "y": 103.69087314605713,
+          "z": 2.5625
+        },
+        {
+          "frame": 268,
+          "time": 7046.399999999907,
+          "segment": "drive",
+          "x": 24.374082565307617,
+          "y": 104.25847578048706,
+          "z": 2.5625
+        }
+      ],
+      "traceFile": "balanced-tank-contact-run1.json.gz",
+      "screenshots": []
+    },
+    {
+      "label": "reskin",
+      "scenario": {
+        "id": "tank-contact",
+        "level": 18,
+        "name": "Tank",
+        "driveFrames": 140
+      },
+      "run": 1,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {},
+      "renderedFrames": 140,
+      "cadenceSamples": 139,
+      "cadenceMs": {
+        "median": 27.3,
+        "p95": 29.1
+      },
+      "mainLoopMs": {
+        "median": 4,
+        "p95": 4.3
+      },
+      "matricesPerFrame": {
+        "min": 144,
+        "max": 144
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 129
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 269
+        }
+      ],
+      "modelCenters": [
+        {
+          "frame": 130,
+          "time": 3317.4000000003725,
+          "segment": "drive",
+          "x": 4.93985053896904,
+          "y": 102.4375,
+          "z": 2.5625
+        },
+        {
+          "frame": 138,
+          "time": 3521,
+          "segment": "drive",
+          "x": 5.132648304104805,
+          "y": 102.4375,
+          "z": 2.5625
+        },
+        {
+          "frame": 146,
+          "time": 3737.7000000001863,
+          "segment": "drive",
+          "x": 5.5258671045303345,
+          "y": 102.4670181274414,
+          "z": 2.5625
+        },
+        {
+          "frame": 154,
+          "time": 3949.100000000093,
+          "segment": "drive",
+          "x": 6.113729953765869,
+          "y": 102.50864791870117,
+          "z": 2.5625
+        },
+        {
+          "frame": 162,
+          "time": 4164.9000000003725,
+          "segment": "drive",
+          "x": 6.823833227157593,
+          "y": 102.4188346862793,
+          "z": 2.5625
+        },
+        {
+          "frame": 170,
+          "time": 4380.9000000003725,
+          "segment": "drive",
+          "x": 7.746299296617508,
+          "y": 102.29797744750977,
+          "z": 2.5625
+        },
+        {
+          "frame": 178,
+          "time": 4600.200000000186,
+          "segment": "drive",
+          "x": 8.905918717384338,
+          "y": 101.79961013793945,
+          "z": 2.5625
+        },
+        {
+          "frame": 186,
+          "time": 4819.200000000186,
+          "segment": "drive",
+          "x": 10.082450807094574,
+          "y": 101.43643236160278,
+          "z": 2.5625
+        },
+        {
+          "frame": 194,
+          "time": 5037.5,
+          "segment": "drive",
+          "x": 11.732166707515717,
+          "y": 101.43744277954102,
+          "z": 2.5625
+        },
+        {
+          "frame": 202,
+          "time": 5258.9000000003725,
+          "segment": "drive",
+          "x": 13.792520940303802,
+          "y": 101.4374852180481,
+          "z": 2.5625
+        },
+        {
+          "frame": 210,
+          "time": 5486.300000000279,
+          "segment": "drive",
+          "x": 16.279219388961792,
+          "y": 101.56468200683594,
+          "z": 2.5625
+        },
+        {
+          "frame": 218,
+          "time": 5718.700000000186,
+          "segment": "drive",
+          "x": 18.000359416007996,
+          "y": 102.74400758743286,
+          "z": 2.5625
+        },
+        {
+          "frame": 226,
+          "time": 5948,
+          "segment": "drive",
+          "x": 19.437520027160645,
+          "y": 103.4804916381836,
+          "z": 2.5625
+        },
+        {
+          "frame": 234,
+          "time": 6169.300000000279,
+          "segment": "drive",
+          "x": 20.925755620002747,
+          "y": 103.48839950561523,
+          "z": 2.5625
+        },
+        {
+          "frame": 242,
+          "time": 6383,
+          "segment": "drive",
+          "x": 22.00771713256836,
+          "y": 103.4010009765625,
+          "z": 2.5625
+        },
+        {
+          "frame": 250,
+          "time": 6597.800000000279,
+          "segment": "drive",
+          "x": 22.983694076538086,
+          "y": 103.6616439819336,
+          "z": 2.5625
+        },
+        {
+          "frame": 258,
+          "time": 6816.600000000093,
+          "segment": "drive",
+          "x": 24.459692120552063,
+          "y": 104.2141261100769,
+          "z": 2.5625
+        },
+        {
+          "frame": 266,
+          "time": 7037.800000000279,
+          "segment": "drive",
+          "x": 25.86372745037079,
+          "y": 104.66535186767578,
+          "z": 2.5625
+        }
+      ],
+      "traceFile": "reskin-tank-contact-run1.json.gz",
+      "screenshots": []
+    },
+    {
+      "label": "reskin",
+      "scenario": {
+        "id": "brake-fail-retry",
+        "level": 1,
+        "name": "First Gear"
+      },
+      "run": 2,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {
+        "nativeFailure": true,
+        "nativeRetryResumed": true,
+        "reversal": {
+          "furthest": 4.964160710573196,
+          "finalX": 2.248731229454279,
+          "retreat": 2.7154294811189175
+        }
+      },
+      "renderedFrames": 146,
+      "cadenceSamples": 143,
+      "cadenceMs": {
+        "median": 23.4,
+        "p95": 28.8
+      },
+      "mainLoopMs": {
+        "median": 1,
+        "p95": 1.6
+      },
+      "matricesPerFrame": {
+        "min": 97,
+        "max": 291
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 128
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 148
+        },
+        {
+          "type": "keydown",
+          "code": "ArrowLeft",
+          "trusted": true,
+          "frame": 148
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowLeft",
+          "trusted": true,
+          "frame": 343
+        },
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 375
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 415
+        }
+      ],
+      "modelCenters": [
+        {
+          "frame": 129,
+          "time": 3234.5999999996275,
+          "segment": "accelerate",
+          "x": 3.5146086290478706,
+          "y": 102.51305055618286,
+          "z": 2.5625
+        },
+        {
+          "frame": 137,
+          "time": 3423.5,
+          "segment": "accelerate",
+          "x": 3.7380799651145935,
+          "y": 102.53275680541992,
+          "z": 2.5625
+        },
+        {
+          "frame": 145,
+          "time": 3615.7999999998137,
+          "segment": "accelerate",
+          "x": 4.095845744013786,
+          "y": 102.65141201019287,
+          "z": 2.5625
+        },
+        {
+          "frame": 153,
+          "time": 3799.399999999907,
+          "segment": "brake-and-reverse",
+          "x": 4.505621179938316,
+          "y": 102.68914222717285,
+          "z": 2.5625
+        },
+        {
+          "frame": 161,
+          "time": 3980.6999999997206,
+          "segment": "brake-and-reverse",
+          "x": 4.870613530278206,
+          "y": 102.5481071472168,
+          "z": 2.5625
+        },
+        {
+          "frame": 169,
+          "time": 4164.899999999907,
+          "segment": "brake-and-reverse",
+          "x": 4.964160710573196,
+          "y": 102.65929174423218,
+          "z": 2.5625
+        },
+        {
+          "frame": 177,
+          "time": 4356.299999999814,
+          "segment": "brake-and-reverse",
+          "x": 4.811292886734009,
+          "y": 102.98069095611572,
+          "z": 2.5625
+        },
+        {
+          "frame": 185,
+          "time": 4546,
+          "segment": "brake-and-reverse",
+          "x": 4.507095396518707,
+          "y": 103.24917030334473,
+          "z": 2.5625
+        },
+        {
+          "frame": 193,
+          "time": 4735.0999999996275,
+          "segment": "brake-and-reverse",
+          "x": 4.144480347633362,
+          "y": 103.37012195587158,
+          "z": 2.5625
+        },
+        {
+          "frame": 201,
+          "time": 4922.199999999721,
+          "segment": "brake-and-reverse",
+          "x": 3.7047757655382156,
+          "y": 103.45076847076416,
+          "z": 2.5625
+        },
+        {
+          "frame": 209,
+          "time": 5113.699999999721,
+          "segment": "brake-and-reverse",
+          "x": 3.331586182117462,
+          "y": 103.49508810043335,
+          "z": 2.5625
+        },
+        {
+          "frame": 217,
+          "time": 5322.899999999907,
+          "segment": "brake-and-reverse",
+          "x": 2.9606409519910812,
+          "y": 103.35828876495361,
+          "z": 2.5625
+        },
+        {
+          "frame": 225,
+          "time": 5557.5999999996275,
+          "segment": "brake-and-reverse",
+          "x": 2.4996957555413246,
+          "y": 102.9676365852356,
+          "z": 2.539542078971863
+        },
+        {
+          "frame": 233,
+          "time": 5785.5,
+          "segment": "brake-and-reverse",
+          "x": 2.248731229454279,
+          "y": 102.53702211380005,
+          "z": 2.460611656308174
+        },
+        {
+          "frame": 377,
+          "time": 8423.099999999627,
+          "segment": "accelerate-after-retry",
+          "x": 3.51759772002697,
+          "y": 102.51162195205688,
+          "z": 2.5625
+        },
+        {
+          "frame": 385,
+          "time": 8567.19999999972,
+          "segment": "accelerate-after-retry",
+          "x": 3.6618096455931664,
+          "y": 102.5175290107727,
+          "z": 2.5625
+        },
+        {
+          "frame": 393,
+          "time": 8752.899999999907,
+          "segment": "accelerate-after-retry",
+          "x": 3.994614228606224,
+          "y": 102.61352968215942,
+          "z": 2.5625
+        },
+        {
+          "frame": 401,
+          "time": 8934.899999999907,
+          "segment": "accelerate-after-retry",
+          "x": 4.503001376986504,
+          "y": 102.75008010864258,
+          "z": 2.5625
+        },
+        {
+          "frame": 409,
+          "time": 9119,
+          "segment": "accelerate-after-retry",
+          "x": 5.1017371863126755,
+          "y": 102.76438236236572,
+          "z": 2.5625
+        }
+      ],
+      "traceFile": "reskin-brake-fail-retry-run2.json.gz",
+      "screenshots": []
+    },
+    {
+      "label": "balanced",
+      "scenario": {
+        "id": "brake-fail-retry",
+        "level": 1,
+        "name": "First Gear"
+      },
+      "run": 2,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {
+        "nativeFailure": true,
+        "nativeRetryResumed": true,
+        "reversal": {
+          "furthest": 4.852090150117874,
+          "finalX": 2.168348304927349,
+          "retreat": 2.683741845190525
+        }
+      },
+      "renderedFrames": 152,
+      "cadenceSamples": 148,
+      "cadenceMs": {
+        "median": 22.8,
+        "p95": 24.9
+      },
+      "mainLoopMs": {
+        "median": 0.9,
+        "p95": 1.6
+      },
+      "matricesPerFrame": {
+        "min": 97,
+        "max": 291
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 123
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 143
+        },
+        {
+          "type": "keydown",
+          "code": "ArrowLeft",
+          "trusted": true,
+          "frame": 143
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowLeft",
+          "trusted": true,
+          "frame": 338
+        },
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 371
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 411
+        }
+      ],
+      "modelCenters": [
+        {
+          "frame": 124,
+          "time": 3229.100000000093,
+          "segment": "accelerate",
+          "x": 3.5049171447753906,
+          "y": 102.51378870010376,
+          "z": 2.5625
+        },
+        {
+          "frame": 132,
+          "time": 3407,
+          "segment": "accelerate",
+          "x": 3.6931164413690567,
+          "y": 102.52210140228271,
+          "z": 2.5625
+        },
+        {
+          "frame": 140,
+          "time": 3589.100000000093,
+          "segment": "accelerate",
+          "x": 4.022426679730415,
+          "y": 102.62881469726562,
+          "z": 2.5625
+        },
+        {
+          "frame": 148,
+          "time": 3772.3000000002794,
+          "segment": "brake-and-reverse",
+          "x": 4.410151720046997,
+          "y": 102.68571758270264,
+          "z": 2.5625
+        },
+        {
+          "frame": 156,
+          "time": 3957.399999999907,
+          "segment": "brake-and-reverse",
+          "x": 4.7562300860881805,
+          "y": 102.55703687667847,
+          "z": 2.5625
+        },
+        {
+          "frame": 164,
+          "time": 4136.700000000186,
+          "segment": "brake-and-reverse",
+          "x": 4.852090150117874,
+          "y": 102.65771293640137,
+          "z": 2.5625
+        },
+        {
+          "frame": 172,
+          "time": 4319.100000000093,
+          "segment": "brake-and-reverse",
+          "x": 4.691424325108528,
+          "y": 102.97019863128662,
+          "z": 2.5625
+        },
+        {
+          "frame": 180,
+          "time": 4500.399999999907,
+          "segment": "brake-and-reverse",
+          "x": 4.405141040682793,
+          "y": 103.22797203063965,
+          "z": 2.5625
+        },
+        {
+          "frame": 188,
+          "time": 4680.200000000186,
+          "segment": "brake-and-reverse",
+          "x": 4.079722374677658,
+          "y": 103.35384130477905,
+          "z": 2.5625
+        },
+        {
+          "frame": 196,
+          "time": 4858,
+          "segment": "brake-and-reverse",
+          "x": 3.624196544289589,
+          "y": 103.43509483337402,
+          "z": 2.5625
+        },
+        {
+          "frame": 204,
+          "time": 5033.399999999907,
+          "segment": "brake-and-reverse",
+          "x": 3.2607516944408417,
+          "y": 103.49819087982178,
+          "z": 2.5625
+        },
+        {
+          "frame": 212,
+          "time": 5226.600000000093,
+          "segment": "brake-and-reverse",
+          "x": 2.9113089591264725,
+          "y": 103.42311811447144,
+          "z": 2.5625
+        },
+        {
+          "frame": 220,
+          "time": 5428,
+          "segment": "brake-and-reverse",
+          "x": 2.5291098281741142,
+          "y": 103.15297937393188,
+          "z": 2.5625
+        },
+        {
+          "frame": 228,
+          "time": 5629.200000000186,
+          "segment": "brake-and-reverse",
+          "x": 2.168348304927349,
+          "y": 102.74803829193115,
+          "z": 2.518130302429199
+        },
+        {
+          "frame": 372,
+          "time": 8273.399999999907,
+          "segment": "accelerate-after-retry",
+          "x": 3.5049513205885887,
+          "y": 102.51220512390137,
+          "z": 2.5625
+        },
+        {
+          "frame": 380,
+          "time": 8411.80000000028,
+          "segment": "accelerate-after-retry",
+          "x": 3.629740223288536,
+          "y": 102.5155177116394,
+          "z": 2.5625
+        },
+        {
+          "frame": 388,
+          "time": 8594.100000000093,
+          "segment": "accelerate-after-retry",
+          "x": 3.936902239918709,
+          "y": 102.5879168510437,
+          "z": 2.5625
+        },
+        {
+          "frame": 396,
+          "time": 8777,
+          "segment": "accelerate-after-retry",
+          "x": 4.413436219096184,
+          "y": 102.7186598777771,
+          "z": 2.5625
+        },
+        {
+          "frame": 404,
+          "time": 8961.100000000093,
+          "segment": "accelerate-after-retry",
+          "x": 4.9875002056360245,
+          "y": 102.73637771606445,
+          "z": 2.5625
+        }
+      ],
+      "traceFile": "balanced-brake-fail-retry-run2.json.gz",
+      "screenshots": []
+    },
+    {
+      "label": "reskin",
+      "scenario": {
+        "id": "rope-bridge",
+        "level": 3,
+        "name": "Rope Bridge",
+        "driveFrames": 205
+      },
+      "run": 2,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {},
+      "renderedFrames": 205,
+      "cadenceSamples": 204,
+      "cadenceMs": {
+        "median": 23,
+        "p95": 25
+      },
+      "mainLoopMs": {
+        "median": 1.5,
+        "p95": 2.7
+      },
+      "matricesPerFrame": {
+        "min": 115,
+        "max": 115
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 130
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 335
+        }
+      ],
+      "modelCenters": [
+        {
+          "frame": 131,
+          "time": 3275.2999999998137,
+          "segment": "drive",
+          "x": 3.5146508142352104,
+          "y": 102.51306772232056,
+          "z": 1.5625
+        },
+        {
+          "frame": 139,
+          "time": 3457.2999999998137,
+          "segment": "drive",
+          "x": 3.717120811343193,
+          "y": 102.52646160125732,
+          "z": 1.5625
+        },
+        {
+          "frame": 147,
+          "time": 3647.1999999997206,
+          "segment": "drive",
+          "x": 4.060689032077789,
+          "y": 102.64206838607788,
+          "z": 1.5625
+        },
+        {
+          "frame": 155,
+          "time": 3831.899999999907,
+          "segment": "drive",
+          "x": 4.557310402393341,
+          "y": 102.71629619598389,
+          "z": 1.5625
+        },
+        {
+          "frame": 163,
+          "time": 4011.1999999997206,
+          "segment": "drive",
+          "x": 5.139769494533539,
+          "y": 102.68260717391968,
+          "z": 1.5625
+        },
+        {
+          "frame": 171,
+          "time": 4196.199999999721,
+          "segment": "drive",
+          "x": 5.856446087360382,
+          "y": 102.58918523788452,
+          "z": 1.5625
+        },
+        {
+          "frame": 179,
+          "time": 4380.5,
+          "segment": "drive",
+          "x": 6.743788480758667,
+          "y": 102.51646089553833,
+          "z": 1.5625
+        },
+        {
+          "frame": 187,
+          "time": 4571.100000000093,
+          "segment": "drive",
+          "x": 7.910744935274124,
+          "y": 102.46784114837646,
+          "z": 1.5625
+        },
+        {
+          "frame": 195,
+          "time": 4762.100000000093,
+          "segment": "drive",
+          "x": 9.091378659009933,
+          "y": 102.29927158355713,
+          "z": 1.5625
+        },
+        {
+          "frame": 203,
+          "time": 4945.399999999907,
+          "segment": "drive",
+          "x": 10.298353135585785,
+          "y": 101.91427993774414,
+          "z": 1.5625
+        },
+        {
+          "frame": 211,
+          "time": 5127.199999999721,
+          "segment": "drive",
+          "x": 11.619195520877838,
+          "y": 101.37501049041748,
+          "z": 1.5625001192092896
+        },
+        {
+          "frame": 219,
+          "time": 5315.299999999814,
+          "segment": "drive",
+          "x": 13.379413366317749,
+          "y": 101.04036951065063,
+          "z": 1.562500186264515
+        },
+        {
+          "frame": 227,
+          "time": 5511.199999999721,
+          "segment": "drive",
+          "x": 15.665765821933746,
+          "y": 100.96475505828857,
+          "z": 1.5625010654330254
+        },
+        {
+          "frame": 235,
+          "time": 5706.600000000093,
+          "segment": "drive",
+          "x": 18.17527484893799,
+          "y": 101.20217943191528,
+          "z": 1.5625006556510925
+        },
+        {
+          "frame": 243,
+          "time": 5904,
+          "segment": "drive",
+          "x": 20.286208271980286,
+          "y": 102.15471696853638,
+          "z": 1.5622603967785835
+        },
+        {
+          "frame": 251,
+          "time": 6101.600000000093,
+          "segment": "drive",
+          "x": 21.746959567070007,
+          "y": 103.72491073608398,
+          "z": 1.5625263452529907
+        },
+        {
+          "frame": 259,
+          "time": 6295.299999999814,
+          "segment": "drive",
+          "x": 23.190363883972168,
+          "y": 104.90595293045044,
+          "z": 1.5625016689300537
+        },
+        {
+          "frame": 267,
+          "time": 6491.399999999907,
+          "segment": "drive",
+          "x": 24.597933769226074,
+          "y": 105.7258038520813,
+          "z": 1.5625
+        },
+        {
+          "frame": 275,
+          "time": 6674.100000000093,
+          "segment": "drive",
+          "x": 25.874938011169434,
+          "y": 106.17696762084961,
+          "z": 1.5625
+        },
+        {
+          "frame": 283,
+          "time": 6848.100000000093,
+          "segment": "drive",
+          "x": 27.034001350402832,
+          "y": 106.2973403930664,
+          "z": 1.5625
+        },
+        {
+          "frame": 291,
+          "time": 7018,
+          "segment": "drive",
+          "x": 28.30850124359131,
+          "y": 106.11516952514648,
+          "z": 1.5625
+        },
+        {
+          "frame": 299,
+          "time": 7184.600000000093,
+          "segment": "drive",
+          "x": 29.46992588043213,
+          "y": 105.66361618041992,
+          "z": 1.5625
+        },
+        {
+          "frame": 307,
+          "time": 7350.699999999721,
+          "segment": "drive",
+          "x": 30.63668441772461,
+          "y": 104.93899154663086,
+          "z": 1.5625
+        },
+        {
+          "frame": 315,
+          "time": 7522.199999999721,
+          "segment": "drive",
+          "x": 31.804267048835754,
+          "y": 103.94269943237305,
+          "z": 1.5625
+        },
+        {
+          "frame": 323,
+          "time": 7700,
+          "segment": "drive",
+          "x": 33.033438086509705,
+          "y": 102.85740423202515,
+          "z": 1.5624993965029716
+        },
+        {
+          "frame": 331,
+          "time": 7887.299999999814,
+          "segment": "drive",
+          "x": 34.56328535079956,
+          "y": 102.4186224937439,
+          "z": 1.5619884580373764
+        }
+      ],
+      "traceFile": "reskin-rope-bridge-run2.json.gz",
+      "screenshots": []
+    },
+    {
+      "label": "balanced",
+      "scenario": {
+        "id": "rope-bridge",
+        "level": 3,
+        "name": "Rope Bridge",
+        "driveFrames": 205
+      },
+      "run": 2,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {},
+      "renderedFrames": 205,
+      "cadenceSamples": 204,
+      "cadenceMs": {
+        "median": 23,
+        "p95": 25.1
+      },
+      "mainLoopMs": {
+        "median": 1.5,
+        "p95": 2.7
+      },
+      "matricesPerFrame": {
+        "min": 115,
+        "max": 115
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 129
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 334
+        }
+      ],
+      "modelCenters": [
+        {
+          "frame": 130,
+          "time": 3244.899999999907,
+          "segment": "drive",
+          "x": 3.5146508142352104,
+          "y": 102.51306772232056,
+          "z": 1.5625
+        },
+        {
+          "frame": 138,
+          "time": 3423.7999999998137,
+          "segment": "drive",
+          "x": 3.717120811343193,
+          "y": 102.52646160125732,
+          "z": 1.5625
+        },
+        {
+          "frame": 146,
+          "time": 3607.100000000093,
+          "segment": "drive",
+          "x": 4.060689032077789,
+          "y": 102.64206838607788,
+          "z": 1.5625
+        },
+        {
+          "frame": 154,
+          "time": 3787.6999999997206,
+          "segment": "drive",
+          "x": 4.557310402393341,
+          "y": 102.71629619598389,
+          "z": 1.5625
+        },
+        {
+          "frame": 162,
+          "time": 3965.6999999997206,
+          "segment": "drive",
+          "x": 5.082989156246185,
+          "y": 102.68945407867432,
+          "z": 1.5625
+        },
+        {
+          "frame": 170,
+          "time": 4140.100000000093,
+          "segment": "drive",
+          "x": 5.785786956548691,
+          "y": 102.59847259521484,
+          "z": 1.5625
+        },
+        {
+          "frame": 178,
+          "time": 4323.299999999814,
+          "segment": "drive",
+          "x": 6.651419550180435,
+          "y": 102.51474285125732,
+          "z": 1.5625
+        },
+        {
+          "frame": 186,
+          "time": 4506.799999999814,
+          "segment": "drive",
+          "x": 7.705282151699066,
+          "y": 102.48597431182861,
+          "z": 1.5625
+        },
+        {
+          "frame": 194,
+          "time": 4692.399999999907,
+          "segment": "drive",
+          "x": 8.870552122592926,
+          "y": 102.34291982650757,
+          "z": 1.5625
+        },
+        {
+          "frame": 202,
+          "time": 4880.199999999721,
+          "segment": "drive",
+          "x": 10.07940673828125,
+          "y": 102.00844955444336,
+          "z": 1.5625
+        },
+        {
+          "frame": 210,
+          "time": 5066.399999999907,
+          "segment": "drive",
+          "x": 11.358895480632782,
+          "y": 101.47281742095947,
+          "z": 1.5625000596046448
+        },
+        {
+          "frame": 218,
+          "time": 5259.600000000093,
+          "segment": "drive",
+          "x": 13.209773123264313,
+          "y": 101.06774044036865,
+          "z": 1.562500186264515
+        },
+        {
+          "frame": 226,
+          "time": 5456.399999999907,
+          "segment": "drive",
+          "x": 15.265365540981293,
+          "y": 100.934006690979,
+          "z": 1.562500573694706
+        },
+        {
+          "frame": 234,
+          "time": 5648,
+          "segment": "drive",
+          "x": 17.751427173614502,
+          "y": 101.15859460830688,
+          "z": 1.5625011250376701
+        },
+        {
+          "frame": 242,
+          "time": 5841.100000000093,
+          "segment": "drive",
+          "x": 20.12461566925049,
+          "y": 102.00997686386108,
+          "z": 1.5636996775865555
+        },
+        {
+          "frame": 250,
+          "time": 6037.5,
+          "segment": "drive",
+          "x": 21.50344204902649,
+          "y": 103.49105072021484,
+          "z": 1.5625320076942444
+        },
+        {
+          "frame": 258,
+          "time": 6237.399999999907,
+          "segment": "drive",
+          "x": 22.954168677330017,
+          "y": 104.73661804199219,
+          "z": 1.5625020265579224
+        },
+        {
+          "frame": 266,
+          "time": 6431.699999999721,
+          "segment": "drive",
+          "x": 24.368428349494934,
+          "y": 105.61026048660278,
+          "z": 1.5625
+        },
+        {
+          "frame": 274,
+          "time": 6679.699999999721,
+          "segment": "drive",
+          "x": 26.110321044921875,
+          "y": 106.22530746459961,
+          "z": 1.5625
+        },
+        {
+          "frame": 282,
+          "time": 6854.5,
+          "segment": "drive",
+          "x": 27.38567543029785,
+          "y": 106.28351593017578,
+          "z": 1.5625
+        },
+        {
+          "frame": 290,
+          "time": 7022.600000000093,
+          "segment": "drive",
+          "x": 28.5455322265625,
+          "y": 106.05055618286133,
+          "z": 1.5625
+        },
+        {
+          "frame": 298,
+          "time": 7189.5,
+          "segment": "drive",
+          "x": 29.708815574645996,
+          "y": 105.54516983032227,
+          "z": 1.5625
+        },
+        {
+          "frame": 306,
+          "time": 7355.399999999907,
+          "segment": "drive",
+          "x": 30.877538561820984,
+          "y": 104.76660919189453,
+          "z": 1.5625
+        },
+        {
+          "frame": 314,
+          "time": 7523.600000000093,
+          "segment": "drive",
+          "x": 32.04653453826904,
+          "y": 103.71895599365234,
+          "z": 1.5625
+        },
+        {
+          "frame": 322,
+          "time": 7697.299999999814,
+          "segment": "drive",
+          "x": 33.33292317390442,
+          "y": 102.75000047683716,
+          "z": 1.5604742988944054
+        },
+        {
+          "frame": 330,
+          "time": 7881,
+          "segment": "drive",
+          "x": 34.837093114852905,
+          "y": 102.48874044418335,
+          "z": 1.562366597354412
+        }
+      ],
+      "traceFile": "balanced-rope-bridge-run2.json.gz",
+      "screenshots": []
+    },
+    {
+      "label": "reskin",
+      "scenario": {
+        "id": "tank-contact",
+        "level": 18,
+        "name": "Tank",
+        "driveFrames": 140
+      },
+      "run": 2,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {},
+      "renderedFrames": 140,
+      "cadenceSamples": 139,
+      "cadenceMs": {
+        "median": 28.4,
+        "p95": 32.3
+      },
+      "mainLoopMs": {
+        "median": 4,
+        "p95": 4.4
+      },
+      "matricesPerFrame": {
+        "min": 144,
+        "max": 144
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 131
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 271
+        }
+      ],
+      "modelCenters": [
+        {
+          "frame": 132,
+          "time": 3342.2000000001863,
+          "segment": "drive",
+          "x": 4.9328130185604095,
+          "y": 102.43750047683716,
+          "z": 2.5625
+        },
+        {
+          "frame": 140,
+          "time": 3556.100000000093,
+          "segment": "drive",
+          "x": 5.127007320523262,
+          "y": 102.43749952316284,
+          "z": 2.5625
+        },
+        {
+          "frame": 148,
+          "time": 3772,
+          "segment": "drive",
+          "x": 5.517811715602875,
+          "y": 102.46527481079102,
+          "z": 2.5625
+        },
+        {
+          "frame": 156,
+          "time": 4019.3000000002794,
+          "segment": "drive",
+          "x": 6.161199897527695,
+          "y": 102.507568359375,
+          "z": 2.5625
+        },
+        {
+          "frame": 164,
+          "time": 4261.600000000093,
+          "segment": "drive",
+          "x": 7.081048846244812,
+          "y": 102.39715623855591,
+          "z": 2.5625
+        },
+        {
+          "frame": 172,
+          "time": 4509.800000000279,
+          "segment": "drive",
+          "x": 8.219068706035614,
+          "y": 102.14477634429932,
+          "z": 2.5625
+        },
+        {
+          "frame": 180,
+          "time": 4764.700000000186,
+          "segment": "drive",
+          "x": 9.484709620475769,
+          "y": 101.50907945632935,
+          "z": 2.5625
+        },
+        {
+          "frame": 188,
+          "time": 5065.5,
+          "segment": "drive",
+          "x": 11.558152616024017,
+          "y": 101.43711519241333,
+          "z": 2.5625
+        },
+        {
+          "frame": 196,
+          "time": 5310,
+          "segment": "drive",
+          "x": 13.920686542987823,
+          "y": 101.43748474121094,
+          "z": 2.5625
+        },
+        {
+          "frame": 204,
+          "time": 5550.300000000279,
+          "segment": "drive",
+          "x": 16.579187214374542,
+          "y": 101.60125350952148,
+          "z": 2.5625
+        },
+        {
+          "frame": 212,
+          "time": 5772.100000000093,
+          "segment": "drive",
+          "x": 17.995386958122253,
+          "y": 102.50729751586914,
+          "z": 2.5625
+        },
+        {
+          "frame": 220,
+          "time": 5992.600000000093,
+          "segment": "drive",
+          "x": 19.125757336616516,
+          "y": 102.8154296875,
+          "z": 2.5625
+        },
+        {
+          "frame": 228,
+          "time": 6221.700000000186,
+          "segment": "drive",
+          "x": 20.25203812122345,
+          "y": 102.8227310180664,
+          "z": 2.5625
+        },
+        {
+          "frame": 236,
+          "time": 6446.800000000279,
+          "segment": "drive",
+          "x": 21.13835906982422,
+          "y": 102.98702621459961,
+          "z": 2.5625
+        },
+        {
+          "frame": 244,
+          "time": 6672.200000000186,
+          "segment": "drive",
+          "x": 22.354920387268066,
+          "y": 103.43182754516602,
+          "z": 2.5625
+        },
+        {
+          "frame": 252,
+          "time": 6891,
+          "segment": "drive",
+          "x": 23.697314262390137,
+          "y": 103.94308519363403,
+          "z": 2.5625
+        },
+        {
+          "frame": 260,
+          "time": 7114.100000000093,
+          "segment": "drive",
+          "x": 24.981998443603516,
+          "y": 104.55569505691528,
+          "z": 2.5625
+        },
+        {
+          "frame": 268,
+          "time": 7338.9000000003725,
+          "segment": "drive",
+          "x": 26.379966616630554,
+          "y": 104.9361457824707,
+          "z": 2.5625
+        }
+      ],
+      "traceFile": "reskin-tank-contact-run2.json.gz",
+      "screenshots": []
+    },
+    {
+      "label": "balanced",
+      "scenario": {
+        "id": "tank-contact",
+        "level": 18,
+        "name": "Tank",
+        "driveFrames": 140
+      },
+      "run": 2,
+      "health": {
+        "glError": 0,
+        "contextLost": false,
+        "aa": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "backing": [
+          1280,
+          720
+        ]
+      },
+      "outcome": {},
+      "renderedFrames": 140,
+      "cadenceSamples": 139,
+      "cadenceMs": {
+        "median": 26.7,
+        "p95": 29.4
+      },
+      "mainLoopMs": {
+        "median": 3.9,
+        "p95": 4.4
+      },
+      "matricesPerFrame": {
+        "min": 144,
+        "max": 144
+      },
+      "trustedInputs": [
+        {
+          "type": "keydown",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 130
+        },
+        {
+          "type": "keyup",
+          "code": "ArrowRight",
+          "trusted": true,
+          "frame": 270
+        }
+      ],
+      "modelCenters": [
+        {
+          "frame": 131,
+          "time": 3266.100000000093,
+          "segment": "drive",
+          "x": 4.93985053896904,
+          "y": 102.4375,
+          "z": 2.5625
+        },
+        {
+          "frame": 139,
+          "time": 3468.100000000093,
+          "segment": "drive",
+          "x": 5.132648304104805,
+          "y": 102.4375,
+          "z": 2.5625
+        },
+        {
+          "frame": 147,
+          "time": 3678.100000000093,
+          "segment": "drive",
+          "x": 5.489270180463791,
+          "y": 102.46154022216797,
+          "z": 2.5625
+        },
+        {
+          "frame": 155,
+          "time": 3889.399999999907,
+          "segment": "drive",
+          "x": 6.06082358956337,
+          "y": 102.51123428344727,
+          "z": 2.5625
+        },
+        {
+          "frame": 163,
+          "time": 4096.600000000093,
+          "segment": "drive",
+          "x": 6.759395062923431,
+          "y": 102.42437744140625,
+          "z": 2.5625
+        },
+        {
+          "frame": 171,
+          "time": 4303.5,
+          "segment": "drive",
+          "x": 7.66862154006958,
+          "y": 102.31277894973755,
+          "z": 2.5625
+        },
+        {
+          "frame": 179,
+          "time": 4517.399999999907,
+          "segment": "drive",
+          "x": 8.736322402954102,
+          "y": 101.89120101928711,
+          "z": 2.5625
+        },
+        {
+          "frame": 187,
+          "time": 4728.100000000093,
+          "segment": "drive",
+          "x": 9.783321857452393,
+          "y": 101.45616960525513,
+          "z": 2.5625
+        },
+        {
+          "frame": 195,
+          "time": 4938.899999999907,
+          "segment": "drive",
+          "x": 11.309454917907715,
+          "y": 101.43738603591919,
+          "z": 2.5625
+        },
+        {
+          "frame": 203,
+          "time": 5154.600000000093,
+          "segment": "drive",
+          "x": 13.283048748970032,
+          "y": 101.43748474121094,
+          "z": 2.5625
+        },
+        {
+          "frame": 211,
+          "time": 5375.799999999814,
+          "segment": "drive",
+          "x": 15.565890371799469,
+          "y": 101.4912223815918,
+          "z": 2.5625
+        },
+        {
+          "frame": 219,
+          "time": 5649.899999999907,
+          "segment": "drive",
+          "x": 17.900982975959778,
+          "y": 102.65630722045898,
+          "z": 2.5625
+        },
+        {
+          "frame": 227,
+          "time": 5870.399999999907,
+          "segment": "drive",
+          "x": 19.33144474029541,
+          "y": 103.45769119262695,
+          "z": 2.5625
+        },
+        {
+          "frame": 235,
+          "time": 6134.399999999907,
+          "segment": "drive",
+          "x": 20.830028533935547,
+          "y": 103.4952163696289,
+          "z": 2.5625
+        },
+        {
+          "frame": 243,
+          "time": 6350,
+          "segment": "drive",
+          "x": 22.00771713256836,
+          "y": 103.4010009765625,
+          "z": 2.5625
+        },
+        {
+          "frame": 251,
+          "time": 6560,
+          "segment": "drive",
+          "x": 23.083009719848633,
+          "y": 103.69904327392578,
+          "z": 2.5625
+        },
+        {
+          "frame": 259,
+          "time": 6775.399999999907,
+          "segment": "drive",
+          "x": 24.459692120552063,
+          "y": 104.2141261100769,
+          "z": 2.5625
+        },
+        {
+          "frame": 267,
+          "time": 6989.100000000093,
+          "segment": "drive",
+          "x": 25.86372745037079,
+          "y": 104.66535186767578,
+          "z": 2.5625
+        }
+      ],
+      "traceFile": "balanced-tank-contact-run2.json.gz",
+      "screenshots": []
+    }
+  ]
+}

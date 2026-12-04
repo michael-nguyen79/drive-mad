@@ -1,0 +1,33 @@
+[
+  {
+    "creator": "Kenney",
+    "source": "https://kenney.nl/assets/toy-car-kit",
+    "license": "CC0-1.0",
+    "archiveSha256": "26c11bbb77102b8dd00cdaf7b2c7ab692416d750dd064de886d809acec346782",
+    "files": {
+      "toy-car-kit/vehicle-monster-truck.mtl": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060",
+      "toy-car-kit/vehicle-monster-truck.obj": "cde1078be023b78789fb283d2bf5a4c806facdec7d6323548f670b22299cb44e",
+      "toy-car-kit/vehicle-truck.mtl": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060",
+      "toy-car-kit/vehicle-truck.obj": "cc5473fe55ef868654014133cef931c62dd8f2411be542f1db1fe34da3f9c711",
+      "toy-car-kit/vehicle-suv.mtl": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060",
+      "toy-car-kit/vehicle-suv.obj": "7925174af14264dcbee6435b8ae34e400d0a2b03c54a55500e29c37489db6816",
+      "toy-car-kit/License.txt": "2406ba62730af7633689439c1e3e913b93e54eada8e73da415003a2bb96b099e",
+      "toy-car-kit/Textures/colormap.png": "0d4947d34ff32acf4a359c7f22ca784e057e7e72f622170a9a77b6fc88fdb70e",
+      "toy-car-kit/item-box.obj": "c3ff632b96acdce2acdf8a5a19c1cf564a41892af9c08612e545720e8ce86d06",
+      "toy-car-kit/item-box.mtl": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+    }
+  },
+  {
+    "creator": "Kenney",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "license": "CC0-1.0",
+    "archiveSha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "files": {
+      "nature-kit/License.txt": "cb96b75e3560ac78d7a53ce6f083f4cdb5c53faea6141b62d63458dcfe1e4b9d",
+      "nature-kit/flower_redA.obj": "50bcfeb7b6f8c361bc7e61ce55dfd0cc61ad95073351026476207b0db93c3121",
+      "nature-kit/flower_redA.mtl": "0c9ad4852b07f6c3b8d1b1d54ed2c19ce48828f259c6fb900c1ced26ba645b53",
+      "nature-kit/plant_bushSmall.obj": "f07e606f1937469330e9cf9fecccccf6c619f632b91e2f3076dd52d15366de39",
+      "nature-kit/plant_bushSmall.mtl": "b186368ad09ddb6673f90f63c45ecac3f793b36fe14f96bd62e6d44922e7e874"
+    }
+  }
+]

@@ -1,0 +1,115 @@
+Drive Mad reskin — local verification output, 2026-12-04
+Frozen artifact: f422cac53e0dc678a9a39a8696475064969650bc-9000003-1
+
+Unit suite
+✔ release adapter exists (0.55275ms)
+✔ rejects partial, mutable, wrong-source and mismatched release identities (1.18ms)
+✔ localizes both runtime downloads and keeps a save database across release paths (7.789667ms)
+✔ rejects modified runtime bytes before extracting the public binary (0.217917ms)
+✔ localizes the real level menu dependencies inside each release (0.174917ms)
+✔ reads all 249 contiguous source files including scientific notation offsets (3.381708ms)
+✔ extracts the pinned game entry from the real resource table (0.934375ms)
+✔ repacks growing and shrinking files with new offsets and keeps loader metadata (0.222667ms)
+✔ leaves the loader HTML and data byte-identical for a no-op repack (0.609958ms)
+✔ rejects unsafe and duplicate virtual filenames (0.2705ms)
+✔ rejects overlaps, gaps, invalid ranges and invalid declared package sizes (0.189833ms)
+✔ rejects a data length that differs from the declared package size (0.109ms)
+✔ rejects a replacement for a file outside the package table (0.232375ms)
+✔ decodes the pinned version-30 asset as 169 raw records including 100 levels (10.700375ms)
+✔ exposes native grid IDs, script spans, collider defaults and group membership (3.442667ms)
+✔ keeps the exact compressed bytes for empty and unchanged voxel edits (11.058958ms)
+✔ patches only the requested existing 3072-byte span (61.827292ms)
+✔ preserves raw flags and opaque optional fields during a voxel edit (0.374916ms)
+✔ rejects unknown or voxel-free prefab IDs and incorrectly sized replacements (5.408708ms)
+✔ rejects invalid, truncated, unsupported and overlong game streams (34.598042ms)
+✔ keeps an empty replacement in the table at its new offset (0.22525ms)
+✔ rejects a prefab grid that cannot fit in the remaining data (0.132459ms)
+✔ reads every byte of the pinned stock-bricks-v27 asset (2.271667ms)
+✔ reads every byte of the pinned stock-frame-v28 asset (0.227042ms)
+✔ reads every byte of the pinned stock-joystick-v29 asset (0.211375ms)
+✔ edits a stock voxel span without upgrading the source version (0.465208ms)
+✔ high-DPR render and native resize agree on capped dimensions and DPR (8.615791ms)
+✔ native DPR below the cap is retained and fractional dimensions settle (9.400625ms)
+✔ resize guards each dimension independently without suppressing initialization (2.108542ms)
+✔ pre-init resize sizes the playfield without calling uninitialized native code (2.529708ms)
+✔ rotation and DPR changes update backing size and native coordinates together (2.766834ms)
+✔ fullscreen enter and exit never overwrite native DPR with a hardcoded 1 (3.736458ms)
+✔ native high-DPI fullscreen strategy respects the same cap before its callback (3.037875ms)
+✔ native fullscreen entry and restore do not rewrite unchanged backing dimensions (2.497166ms)
+✔ source drift fails the adapter instead of silently replacing new rendering behavior (5.393834ms)
+✔ every native event is replaced by a distinct, compatible PCM WAV (10.230417ms)
+✔ release audio matches its provenance and the music stays compact (3.348583ms)
+✔ music starts only after a trusted player action during native gameplay (4.681875ms)
+✔ native stop and page lifecycle pause and resume the same player (4.007417ms)
+✔ fast pause and retry never stack pending play requests (3.866417ms)
+✔ blocked autoplay stays silent until a fresh trusted input (3.176167ms)
+✔ the music control pauses music, remembers mute on reload and can unmute (5.156667ms)
+✔ adapting twice leaves one music control and a stale native bridge fails the build (2.738708ms)
+✔ Tab reaches the music control and Shift+Tab restores the playfield (2.1555ms)
+✔ focused music control handles Enter and Space while movement stays with the game (2.524666ms)
+✔ fullscreen without a music control pauses playback until controls are available (3.039958ms)
+✔ fullscreen requested on the native canvas presents the canvas and music control together (2.176ms)
+✔ vehicle and cloud change shape, while untouched spans remain identical (102.746542ms)
+✔ instanced mountain stays within the original six solid monochrome rectangles (99.905ms)
+✔ each of the 100 native starting grids references fitted vehicle geometry (86.100917ms)
+✔ known stock art is selected by its virtual path and checksum, even with repeated local IDs (129.535959ms)
+✔ rubber lugs show raised highlights, retaining the accepted geometry, glue and orange hubs (75.337042ms)
+✔ staging repacks variable-length native content and exact audio replacements without touching other resources (77.284541ms)
+✔ staging preserves all native non-voxel bytes, game identity, save mount and Balanced rendering (87.542917ms)
+✔ staging rejects missing art, colliding replacement ownership and unresolved package names (131.913167ms)
+✔ x is fastest and each of the six faces occupies its own plane (1.41ms)
+✔ a connected shape can change inside its original box while preserving attachments (15.154875ms)
+✔ surface rectangle estimate counts greedy material patches on exposed planes (1.227833ms)
+✔ a flagged interior attachment face keeps its solid cell even with unchanged outer envelope (0.132ms)
+ℹ tests 59
+ℹ suites 0
+ℹ pass 59
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 578.873541
+
+Build
+Built immutable Drive Mad f422cac53e0dc678a9a39a8696475064969650bc-9000003-1 with local pinned WASM/data and stable save database
+
+Packaged rendering
+PASS high-DPR initialization and antialiasing
+PASS unchanged-size canvas guard
+PASS fullscreen enter/exit: DOM
+PASS fullscreen enter/exit: Emscripten strategy
+PASS post-fullscreen gameplay, menu hit targets and persisted save reload
+PASS Drive Mad Balanced: DPR3 capped1.5, AA, resize guard, rotation, DOM/native fullscreen, gameplay/save reload and touch win
+
+Packaged audio Chromium
+PASS trusted gesture and a single packaged music player
+PASS keyboard focus, activation and native control input
+PASS DOM fullscreen hit target, mouse mute, keyboard unmute and capped DPR
+PASS Emscripten fullscreen hit target, mouse mute, keyboard unmute and capped DPR
+PASS native pause, menu and one resume
+PASS visibility, loop rollover and mute persistence after reload
+PASS f422cac53e0dc678a9a39a8696475064969650bc-9000003-1 in chromium
+
+Packaged audio desktop WebKit
+PASS trusted gesture and a single packaged music player
+PASS keyboard focus, activation and native control input
+PASS DOM fullscreen hit target, mouse mute, keyboard unmute and capped DPR
+PASS Emscripten fullscreen hit target, mouse mute, keyboard unmute and capped DPR
+PASS native pause, menu and one resume
+PASS visibility, loop rollover and mute persistence after reload
+PASS f422cac53e0dc678a9a39a8696475064969650bc-9000003-1 in webkit
+
+
+Shared request-completion smoke fix
+PASS drive-mad: exact-object nested startup/gameplay in portal frame, no failed assets or external requests
+
+Infra suite
+✔ the CLI rejects the former single-step publish command (34.379459ms)
+ℹ tests 98
+ℹ suites 0
+ℹ pass 98
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 33662.787333

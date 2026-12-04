@@ -1,0 +1,84 @@
+{
+  "verifiedOn": "2026-12-02",
+  "scope": "replacement source assets only; not a grant for original runtime/campaign",
+  "packs": [
+    {
+      "id": "toy-car-kit",
+      "sourcePage": "https://kenney.nl/assets/toy-car-kit",
+      "archiveBytes": 5245353,
+      "archiveSha256": "26c11bbb77102b8dd00cdaf7b2c7ab692416d750dd064de886d809acec346782",
+      "license": "CC0-1.0",
+      "licenseMember": "License.txt",
+      "licenseFile": "toy-car-kit-license.txt",
+      "licenseSha256": "a7d2760d0de1d6951f4543214fffe871b3e7ad4b83e236568a0ba9666d49d616",
+      "status": "candidate; not imported into game",
+      "originalLicenseMemberSha256": "2406ba62730af7633689439c1e3e913b93e54eada8e73da415003a2bb96b099e",
+      "storedLicenseNormalization": "LF line endings; trailing whitespace removed; text unchanged"
+    },
+    {
+      "id": "nature-kit",
+      "sourcePage": "https://kenney.nl/assets/nature-kit",
+      "archiveBytes": 10537521,
+      "archiveSha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+      "license": "CC0-1.0",
+      "licenseMember": "License.txt",
+      "licenseFile": "nature-kit-license.txt",
+      "licenseSha256": "f6ef2d9a7ab136c0785c1ef868a1464bf7b5de5abc501a41efd6d55895e7a51b",
+      "status": "candidate; not imported into game",
+      "originalLicenseMemberSha256": "cb96b75e3560ac78d7a53ce6f083f4cdb5c53faea6141b62d63458dcfe1e4b9d",
+      "storedLicenseNormalization": "LF line endings; trailing whitespace removed; text unchanged"
+    },
+    {
+      "id": "impact-sounds",
+      "sourcePage": "https://kenney.nl/assets/impact-sounds",
+      "archiveBytes": 800850,
+      "archiveSha256": "029d734af1582474edf3a694d1b0cebc97c1c152f2f39fa34d4c2bafc5de77f8",
+      "license": "CC0-1.0",
+      "licenseMember": "License.txt",
+      "licenseFile": "impact-sounds-license.txt",
+      "licenseSha256": "4c51e2f4cb359c3c75ebf184820a53a042ea22fc5e67eb2fcb3bba885d1fea87",
+      "status": "candidate; not imported into game",
+      "originalLicenseMemberSha256": "b49aa9c56b04528b95913de13e506a0f7c5e807b9925db9bfef86af1f91120db",
+      "storedLicenseNormalization": "LF line endings; trailing whitespace removed; text unchanged"
+    },
+    {
+      "id": "interface-sounds",
+      "sourcePage": "https://kenney.nl/assets/interface-sounds",
+      "archiveBytes": 834536,
+      "archiveSha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+      "license": "CC0-1.0",
+      "licenseMember": "License.txt",
+      "licenseFile": "interface-sounds-license.txt",
+      "licenseSha256": "c36200e700dd1f244dc4234dd05aa0ca4d8f44eddd23657998011db728d4db9e",
+      "status": "candidate; not imported into game",
+      "originalLicenseMemberSha256": "f7966c773bbed0eca6a9c75081c44a178b38eae112724dbb5fdfbd4192d118a9",
+      "storedLicenseNormalization": "LF line endings; trailing whitespace removed; text unchanged"
+    },
+    {
+      "id": "music-jingles",
+      "sourcePage": "https://kenney.nl/assets/music-jingles",
+      "archiveBytes": 1239525,
+      "archiveSha256": "b729ba57959bd58793d2c5cafa348aaf2655d354f3da35ec4729e03ec77197b8",
+      "license": "CC0-1.0",
+      "licenseMember": "License.txt",
+      "licenseFile": "music-jingles-license.txt",
+      "licenseSha256": "3ae7f6783eb7ab1beed652766ae5f6a287f22ccb630167c9efd2e22b075a8229",
+      "status": "candidate; not imported into game",
+      "originalLicenseMemberSha256": "373b1c880ee6c7a83c1ccf209f251cf45fc9ea9b1f0330844fa7be64a401adc4",
+      "storedLicenseNormalization": "LF line endings; trailing whitespace removed; text unchanged"
+    },
+    {
+      "id": "5-chiptunes-action",
+      "sourcePage": "https://opengameart.org/content/5-chiptunes-action",
+      "archiveBytes": 49639688,
+      "archiveSha256": "ea189990c0fb9a700187ccc740eda72400341a082305a163867467d96346460d",
+      "license": "CC0-1.0",
+      "licenseMember": "INFO.txt",
+      "licenseFile": "5-chiptunes-action-license.txt",
+      "licenseSha256": "385dfec572fa22446edb1484c4bc40a5cb6af3e0e3c3befb8b89b035287921e0",
+      "status": "candidate; not imported into game",
+      "originalLicenseMemberSha256": "1d583448b4625ea8561d4bbbb13fbfa1ed82b54da602bd02966473092c8ade01",
+      "storedLicenseNormalization": "LF line endings; trailing whitespace removed; text unchanged"
+    }
+  ]
+}
