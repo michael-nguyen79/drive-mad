@@ -29,7 +29,9 @@ export function audioWebAssets() {
 function installMusic() {
   const player = document.getElementById("funnygames-music");
   const button = document.getElementById("funnygames-music-toggle");
+  const canvas = document.getElementById("canvas");
   const preference = "funnygames.drive-mad.music-muted";
+  const activationKeys = new Set();
   let active = false;
   let pageShown = true;
   let needsGesture = true;
@@ -75,8 +77,7 @@ function installMusic() {
     syncPlayback();
   }
 
-  button.addEventListener("click", (event) => {
-    if (!event.isTrusted) return;
+  function toggleMusic() {
     muted = !muted;
     needsGesture = false;
     try {
@@ -84,6 +85,44 @@ function installMusic() {
     } catch {}
     showPreference();
     syncPlayback();
+  }
+
+  // GLFW listens on window in capture and SDL cancels key defaults on document.
+  // Handle the control's keys before those listeners and let gameplay keep the rest.
+  function handleControlKey(event) {
+    if (!event.isTrusted) return;
+    const { key, target, type } = event;
+    if (activationKeys.has(key)) {
+      if (type === "keyup") activationKeys.delete(key);
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      return;
+    }
+    if (type !== "keydown" || event.altKey || event.ctrlKey || event.metaKey) return;
+    if (key === "Tab" && [canvas, button, document.body].includes(target)) {
+      event.stopImmediatePropagation();
+      if (target === canvas && !event.shiftKey) {
+        event.preventDefault();
+        button.focus();
+      } else if (target === button && event.shiftKey) {
+        event.preventDefault();
+        canvas.focus();
+      }
+      return;
+    }
+    if (target !== button || event.repeat || (key !== "Enter" && key !== " ")) return;
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    activationKeys.add(key);
+    toggleMusic();
+  }
+
+  for (const type of ["keydown", "keypress", "keyup"]) {
+    window.addEventListener(type, handleControlKey, true);
+  }
+  window.addEventListener("blur", () => activationKeys.clear());
+  button.addEventListener("click", (event) => {
+    if (event.isTrusted) toggleMusic();
   });
   document.addEventListener("pointerup", observeGesture, { capture: true, passive: true });
   document.addEventListener("keydown", (event) => {
@@ -128,11 +167,11 @@ export function adaptAudioHtml(html) {
       state + `\n              document.dispatchEvent(new CustomEvent("funnygames-gameplay", { detail: ${!stopped} }));`,
     ));
   }
-  const body = "  <body>\n";
-  if (html.indexOf(body) < 0 || html.indexOf(body) !== html.lastIndexOf(body)) {
-    throw new Error("Drive Mad audio control needs the outer body");
+  const shell = '        <script type="text/javascript">\n          var pokiDebug = false;';
+  if (html.indexOf(shell) < 0 || html.indexOf(shell) !== html.lastIndexOf(shell)) {
+    throw new Error("Drive Mad audio control needs the gameplay shell");
   }
-  return html.replace(body, body + `
+  return html.replace(shell, `
     <style>
       #funnygames-music-toggle {
         position: fixed;
@@ -156,5 +195,5 @@ export function adaptAudioHtml(html) {
     <audio id="funnygames-music" src="${musicPath}" preload="none" loop hidden></audio>
     <button id="funnygames-music-toggle" type="button" aria-label="Music" aria-pressed="true">Music on</button>
     ${controller}(${installMusic.toString()})();</script>
-`);
+` + shell);
 }

@@ -145,14 +145,19 @@ function page(storage = new Map()) {
     contains(target) { return target === this; },
   });
   const playback = new Playback();
+  const canvas = new EventTarget();
   const document = Object.assign(new EventTarget(), {
     hidden: false,
+    activeElement: canvas,
     getElementById(id) {
+      if (id === "canvas") return canvas;
       if (id === "funnygames-music" && html.match(/<audio\b[^>]+id="funnygames-music"/)) return playback;
       if (id === "funnygames-music-toggle" && html.match(/<button\b[^>]+id="funnygames-music-toggle"/)) return button;
       return null;
     },
   });
+  button.focus = () => { document.activeElement = button; };
+  canvas.focus = () => { document.activeElement = canvas; };
   const window = new EventTarget();
   const context = {
     document, window, Event, CustomEvent,
@@ -168,8 +173,26 @@ function page(storage = new Map()) {
   const imports = html.match(/function poki_gameplay_start\(\) \{[\s\S]*?function poki_gameplay_stop\(\) \{[^}]+\}/);
   assert.ok(nativeState && imports, "the native gameplay imports remain in the app");
   runInNewContext(nativeState[0] + imports[0], context);
+  // Native GLFW installs capture handlers on window after the controller.
+  // SDL's document handler also cancels activation for focused controls.
+  const nativeKeys = [];
+  for (const type of ["keydown", "keyup"]) {
+    window.addEventListener(type, (event) => {
+      nativeKeys.push(event.key);
+      if (["Tab", "Enter", " "].includes(event.key)) event.preventDefault();
+    }, true);
+  }
+
   return {
-    html, button, playback, document, window,
+    html, button, canvas, playback, document, window, nativeKeys,
+    keyboard(key, properties = {}, type = "keydown") {
+      return fire(window, type, {
+        isTrusted: true,
+        target: document.activeElement,
+        key,
+        ...properties,
+      });
+    },
     gameplay: (running) => running ? context.poki_gameplay_start() : context.poki_gameplay_stop(),
     pointer: (isTrusted = true) => fire(document, "pointerup", { isTrusted }),
     key: () => fire(document, "keydown", { isTrusted: true, key: "ArrowRight" }),
@@ -290,4 +313,36 @@ test("adapting twice leaves one music control and a stale native bridge fails th
   const html = adaptAudioHtml(sourceHtml);
   assert.equal(adaptAudioHtml(html), html);
   assert.throws(() => adaptAudioHtml(sourceHtml.replace("if (!pokiStopped) {", "if (pokiStopped === false) {")));
+});
+
+test("Tab reaches the music control and Shift+Tab restores the playfield", () => {
+  const { keyboard, document, canvas, button, nativeKeys } = page();
+  assert.equal(keyboard("Tab").defaultPrevented, true);
+  assert.equal(document.activeElement, button);
+  assert.equal(keyboard("Tab").defaultPrevented, false, "forward Tab can leave the game controls");
+  assert.equal(keyboard("Tab", { shiftKey: true }).defaultPrevented, true);
+  assert.equal(document.activeElement, canvas);
+  assert.deepEqual(nativeKeys, []);
+});
+
+test("focused music control handles Enter and Space while movement stays with the game", () => {
+  const { keyboard, button, canvas, playback, nativeKeys } = page();
+  button.focus();
+  keyboard("Enter");
+  assert.equal(playback.muted, true);
+  keyboard("Enter", { repeat: true });
+  keyboard("Enter", {}, "keyup");
+  assert.equal(playback.muted, true, "holding a key must not flip the setting twice");
+  keyboard(" ");
+  keyboard(" ", {}, "keyup");
+  assert.equal(playback.muted, false);
+  assert.deepEqual(nativeKeys, []);
+  canvas.focus();
+  assert.equal(keyboard("ArrowRight").defaultPrevented, false);
+  assert.deepEqual(nativeKeys, ["ArrowRight"]);
+  keyboard(" ");
+  button.focus();
+  keyboard(" ", {}, "keyup");
+  assert.equal(playback.muted, false);
+  assert.deepEqual(nativeKeys, ["ArrowRight", " ", " "], "a gameplay key release still reaches the game after focus moves");
 });
